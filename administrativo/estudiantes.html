@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#fc5f42",
+                    "outline-variant": "#ddc0ba",
+                    "primary-container": "#e2725b",
+                    "inverse-surface": "#303030",
+                    "secondary": "#b32a13",
+                    "surface-container": "#f0eded",
+                    "on-background": "#1b1c1c",
+                    "on-secondary-fixed": "#3f0400",
+                    "outline": "#89726d",
+                    "primary": "#9f402d",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#eae8e7",
+                    "primary-fixed": "#ffdad3",
+                    "on-secondary-fixed-variant": "#8e1200",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#7296bf",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#d0e4ff",
+                    "surface-bright": "#fbf9f8",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#5d0800",
+                    "surface-tint": "#9f402d",
+                    "on-primary-fixed": "#3e0500",
+                    "primary-fixed-dim": "#ffb4a5",
+                    "on-tertiary-fixed-variant": "#22496e",
+                    "inverse-on-surface": "#f3f0f0",
+                    "background": "#fdfaf5", /* Heritage Minimalism Background */
+                    "on-primary-container": "#5a0d02",
+                    "surface-dim": "#dcd9d9",
+                    "tertiary": "#3c6187",
+                    "on-surface": "#1b1c1c",
+                    "on-tertiary-fixed": "#001d35",
+                    "on-error-container": "#93000a",
+                    "inverse-primary": "#ffb4a5",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f7f2ea", /* Beige Surface Low */
+                    "secondary-fixed": "#ffdad3",
+                    "on-surface-variant": "#56423e",
+                    "secondary-fixed-dim": "#ffb4a5",
+                    "on-tertiary-container": "#002e4f",
+                    "surface": "#fdfaf5",
+                    "on-secondary": "#ffffff",
+                    "surface-container-highest": "#eee6d8", /* Beige Surface Highest */
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#eee6d8",
+                    "tertiary-fixed-dim": "#a5caf5",
+                    "on-primary-fixed-variant": "#802918",
+                    "heritage-beige": "#f5efe6",
+                    "heritage-cream": "#faf7f2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "container-max": "1280px",
+                    "xs": "4px",
+                    "unit": "4px",
+                    "xxl": "80px",
+                    "xl": "48px",
+                    "gutter": "24px",
+                    "sm": "8px",
+                    "md": "16px"
+            },
+            "fontFamily": {
+                    "headline-xl": ["Noto Serif"],
+                    "body-md": ["Inter"],
+                    "label-md": ["Manrope"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Noto Serif"],
+                    "headline-lg": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #fdfaf5; /* Updated to Heritage Minimalism beige background */
+            color: #1b1c1c;
+        }
+        .parchment-texture {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="font-body-md selection:bg-primary-container selection:text-on-primary">
+<div class="fixed inset-0 parchment-texture"></div>
+<div class="flex min-h-screen relative">
+<!-- SideNavBar Component -->
+<aside class="hidden md:flex flex-col h-screen w-64 border-r border-stone-200/50 bg-[#faf7f2] dark:bg-stone-950 sticky top-0 shadow-[10px_0_30px_-15px_rgba(0,0,0,0.05)] z-20">
+<div class="flex flex-col h-full py-10">
+<div class="px-8 mb-10">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-10 h-10 flex items-center justify-center border border-primary text-primary">
+<span class="material-symbols-outlined" data-icon="museum">museum</span>
+</div>
+<h2 class="font-['Noto_Serif'] italic text-lg text-stone-900 dark:text-stone-100">Cultural Center</h2>
+</div>
+<p class="font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold text-stone-500">Educator Portal</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 hover:bg-[#f5efe6] dark:hover:bg-stone-900 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold" href="index.html">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 hover:bg-[#f5efe6] dark:hover:bg-stone-900 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold" href="programas.html">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span>My Classes</span>
+</a>
+<a class="text-[#E2725B] border-l-2 border-[#E2725B] bg-[#f5efe6]/50 dark:bg-stone-900/50 pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold" href="estudiantes.html">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span>Students</span>
+</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 hover:bg-[#f5efe6] dark:hover:bg-stone-900 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+<span class="material-symbols-outlined" data-icon="how_to_reg">how_to_reg</span>
+<span>Attendance</span>
+</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 hover:bg-[#f5efe6] dark:hover:bg-stone-900 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span>Schedule</span>
+</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 hover:bg-[#f5efe6] dark:hover:bg-stone-900 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold" href="reportes.html">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span>Evaluations</span>
+</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 hover:bg-[#f5efe6] dark:hover:bg-stone-900 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+<span class="material-symbols-outlined" data-icon="article">article</span>
+<span>Content</span>
+</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 hover:bg-[#f5efe6] dark:hover:bg-stone-900 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span>Messages</span>
+</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 hover:bg-[#f5efe6] dark:hover:bg-stone-900 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+<span class="material-symbols-outlined" data-icon="event">event</span>
+<span>Events</span>
+</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 hover:bg-[#f5efe6] dark:hover:bg-stone-900 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span>Profile</span>
+</a>
+</nav>
+<div class="px-8 mt-10 border-t border-stone-200/50 pt-10">
+<div class="flex items-center gap-3">
+<img alt="Teacher profile photo" class="w-10 h-10 rounded-full object-cover grayscale" data-alt="Close-up portrait of an elegant woman with short graying hair in a minimalist professional art gallery setting, soft side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAg4a24GGQ5uJmb1viFv09n_q7teOo_9NTiviStO3h2Tz5uvo0AEY3xST3DIyTqjXgmXZ1GEZuhu53zaVSLBB5qq_aAfHGMXMvhvQ-7CuIVEDraRfSmPZlMJsLZpR5Dp3MGvgbj2kq5VjTJnpZkYZLr7RRjgTf5jjCDspJECFKxwJogC22iyRUAt81bN9tqnTgwIykIJ8uuZTwFoqixrCc4WXhBlxlQ3HJReSQFINks-iGLQkNJL91twngQMuTcwtO5xf6FJFz-uJ8"/>
+<div>
+<p class="text-[11px] font-bold text-stone-900 uppercase tracking-wider">M. Tejada</p>
+<p class="text-[10px] text-stone-500 uppercase">Principal Curator</p>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 min-w-0 bg-[#fdfaf5] dark:bg-stone-900">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-8 py-4 bg-[#fdfaf5] dark:bg-stone-900 border-b border-stone-200/50 dark:border-stone-800 z-10 sticky top-0">
+<div class="flex items-center gap-8">
+<h1 class="text-xl font-bold uppercase tracking-widest text-[#E2725B] font-['Noto_Serif']">Lucy Tejada Portal</h1>
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-stone-400" data-icon="search">search</span>
+<input class="pl-10 pr-4 py-1.5 bg-transparent border-b border-stone-300 focus:border-primary focus:ring-0 outline-none text-sm transition-all w-64" placeholder="Global search..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-stone-500 hover:text-primary transition-colors" data-icon="notifications">notifications</button>
+<button class="material-symbols-outlined text-stone-500 hover:text-primary transition-colors" data-icon="settings">settings</button>
+</div>
+</header>
+<div class="max-w-container-max mx-auto px-8 py-xl">
+<!-- Page Title -->
+<div class="mb-xxl border-l-4 border-primary pl-8">
+<h2 class="font-headline-xl text-stone-800 dark:text-stone-100">Gestión de Estudiantes</h2>
+<p class="font-body-lg text-stone-500 italic mt-2">"El arte es la expresión más pura de la libertad humana." — Lucy Tejada</p>
+</div>
+<!-- Action Bar Section -->
+<section class="bg-[#faf7f2] p-lg mb-lg shadow-[0_20px_50px_rgba(0,0,0,0.03)] border border-stone-200/50">
+<div class="flex flex-col md:flex-row items-center gap-lg">
+<div class="relative flex-1 w-full">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-3 bg-transparent border-b border-outline focus:border-primary focus:ring-0 outline-none text-body-md placeholder:text-outline-variant" placeholder="Buscar estudiante por nombre o ID..." type="text"/>
+</div>
+<div class="flex flex-wrap items-center gap-md w-full md:w-auto">
+<div class="relative inline-block text-left">
+<select class="appearance-none bg-transparent border-b border-outline py-3 pl-2 pr-10 font-label-md uppercase text-stone-600 focus:outline-none cursor-pointer">
+<option>Todos los Programas</option>
+<option>Danza Contemporánea</option>
+<option>Artes Visuales</option>
+<option>Teatro y Dramaturgia</option>
+<option>Música Clásica</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none text-stone-400" data-icon="expand_more">expand_more</span>
+</div>
+<button class="bg-[#E2725B] text-white px-lg py-3 font-label-md uppercase tracking-widest hover:bg-[#b32a13] active:scale-95 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="person_add">person_add</span>
+                            Inscribir Nuevo Estudiante
+                        </button>
+</div>
+</div>
+</section>
+<!-- Data Table Section -->
+<div class="bg-[#faf7f2] shadow-[0_30px_60px_-20px_rgba(0,0,0,0.05)] border border-stone-200/50 overflow-hidden">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-[#f5efe6] border-b border-stone-200">
+<th class="px-lg py-md font-label-md uppercase text-outline tracking-wider">Estudiante</th>
+<th class="px-lg py-md font-label-md uppercase text-outline tracking-wider">Programa</th>
+<th class="px-lg py-md font-label-md uppercase text-outline tracking-wider">Inscripción</th>
+<th class="px-lg py-md font-label-md uppercase text-outline tracking-wider">Estado</th>
+<th class="px-lg py-md font-label-md uppercase text-outline tracking-wider text-right">Acciones</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-stone-100">
+<!-- Student Row 1 -->
+<tr class="hover:bg-[#fdfaf5] transition-colors group">
+<td class="px-lg py-md">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 overflow-hidden bg-stone-200">
+<img alt="Estudiante 1" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Portrait of a young Colombian woman with dark hair tied back, looking thoughtfully past the camera, soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYE_8NW_SZyG5hDz4mYXE5oZOFXcB1BrR8AOWYAfKgm9E3giarFXMU8Po9ELEKvwpjfBs2oAq1PQHGZP0LwZjfJegLY5Y8TpzqbDaiwq8VUx7bn1KhEwewejBIGRuHcPP0PGjczlsNOEWT2T2zKEBAgEcaTshIV8xT1sqP3w4XQyljuZtX2f4H1QNgJqVnSacJL2fwR32GjQQO31R2wE31KlINUKlFMj1IuMcFA35YA7hchpGRp8KKaBSylsrUYMtr1LRH3m5fcxY"/>
+</div>
+<div>
+<p class="font-headline-md text-stone-800 leading-tight">Valentina Restrepo</p>
+<p class="text-xs text-outline font-label-md">ID: LT-2024-089</p>
+</div>
+</div>
+</td>
+<td class="px-lg py-md">
+<span class="bg-[#eee6d8] text-stone-600 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-tighter">Danza Contemporánea</span>
+</td>
+<td class="px-lg py-md font-body-md text-stone-600">Mar 12, 2024</td>
+<td class="px-lg py-md">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span class="text-xs font-bold uppercase text-emerald-700 tracking-wide">Activo</span>
+</div>
+</td>
+<td class="px-lg py-md text-right">
+<div class="flex justify-end gap-2">
+<button class="p-2 text-stone-400 hover:text-primary transition-colors hover:bg-[#f5efe6] rounded-full">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+<button class="p-2 text-stone-400 hover:text-primary transition-colors hover:bg-[#f5efe6] rounded-full">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Student Row 2 -->
+<tr class="hover:bg-[#fdfaf5] transition-colors group">
+<td class="px-lg py-md">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 overflow-hidden bg-stone-200">
+<img alt="Estudiante 2" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Headshot of a young man with curly hair smiling gently, warm earth-toned background, artistic portrait style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNuFKWWob7B_cT3KcTw_2pv9MO9-csQghEjJ6gok7jNAn06w8Ke66mqtn8sRop-yfq5YuTB8aqJ4nLClkfqZYPzsh1Rpg9OGEhM93gKZv4ivKJ-LG5UwMCM3NHpJXAlbNxD343_MvsegUFAaVX5qmN1719nvk8VFEQKTGvAnwk0g5ldi4LCNnkb7l84fkA-xVHDxPoF8MVBd-odP0e7Eys5enTq25KEvFvlabrntJ-iaP5Hi9sxRrtQCq-jVfEKh71uo0Vmfda0jg"/>
+</div>
+<div>
+<p class="font-headline-md text-stone-800 leading-tight">Mateo Gutiérrez</p>
+<p class="text-xs text-outline font-label-md">ID: LT-2024-102</p>
+</div>
+</div>
+</td>
+<td class="px-lg py-md">
+<span class="bg-[#eee6d8] text-stone-600 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-tighter">Artes Visuales</span>
+</td>
+<td class="px-lg py-md font-body-md text-stone-600">Feb 28, 2024</td>
+<td class="px-lg py-md">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span class="text-xs font-bold uppercase text-emerald-700 tracking-wide">Activo</span>
+</div>
+</td>
+<td class="px-lg py-md text-right">
+<div class="flex justify-end gap-2">
+<button class="p-2 text-stone-400 hover:text-primary transition-colors hover:bg-[#f5efe6] rounded-full">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+<button class="p-2 text-stone-400 hover:text-primary transition-colors hover:bg-[#f5efe6] rounded-full">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Student Row 3 -->
+<tr class="hover:bg-[#fdfaf5] transition-colors group">
+<td class="px-lg py-md">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 overflow-hidden bg-stone-200">
+<img alt="Estudiante 3" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Professional studio portrait of a man in his early 20s, neutral expression, subtle textured backdrop, high editorial quality" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1W0Up-T9pZX4MnoOAGOfSrexWEknaVg6tdRjpc_SclFJxhtpmZX7G5Hf-_MULnPVHIKi2ZSRhmmFoNVfEZ1GnWb2J2nPHZO9dNbCoj-0E3urVpmnn2qcXos-SQ9xh3dKW1dWwWxcC24KFON3fSMIB2zleGYJkH2GmjYJ6wXhFPdKqIeHoDIcb4iXzQU_y35X4LpGHDeDnLRZ14PtT-CHW_c6kkZIlgyKmK5J2mU9NIJvQkUiXft2EcT3GhlRMVrvkpXxxo11_HAw"/>
+</div>
+<div>
+<p class="font-headline-md text-stone-800 leading-tight">Alejandro Echeverry</p>
+<p class="text-xs text-outline font-label-md">ID: LT-2023-567</p>
+</div>
+</div>
+</td>
+<td class="px-lg py-md">
+<span class="bg-[#eee6d8] text-stone-600 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-tighter">Teatro y Dramaturgia</span>
+</td>
+<td class="px-lg py-md font-body-md text-stone-600">Nov 15, 2023</td>
+<td class="px-lg py-md">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-stone-300"></span>
+<span class="text-xs font-bold uppercase text-stone-400 tracking-wide">Inactivo</span>
+</div>
+</td>
+<td class="px-lg py-md text-right">
+<div class="flex justify-end gap-2">
+<button class="p-2 text-stone-400 hover:text-primary transition-colors hover:bg-[#f5efe6] rounded-full">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+<button class="p-2 text-stone-400 hover:text-primary transition-colors hover:bg-[#f5efe6] rounded-full">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Student Row 4 -->
+<tr class="hover:bg-[#fdfaf5] transition-colors group">
+<td class="px-lg py-md">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 overflow-hidden bg-stone-200">
+<img alt="Estudiante 4" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Portrait of a young woman with a vibrant personality, artistic lighting with hints of warmth, focused and creative aura" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRJsdOFOITI66lYiElPsclY6hk34wdxRwArp6v6HfdzIY4pu3NSHqxvW-aQLWIp6lCSctsYm82nHbL-C3EGFW0Ggr8ibjQa1wcA81Ofqg8BT88QbwiB7srdii3AeJaWVDWf47ZzfMfsvhPJOWUHGlb2LrA-0Ky1MpuWsKFllIVMmuNNU8iCx6CAK5oI5wQI9ddq3MhLzsExoDATnZlQ8Zo0gPRJhDDb4AJ38ANJn0Aj7PVQTvgYal07oxlIf2OuCkZsFp_dOMiFZo"/>
+</div>
+<div>
+<p class="font-headline-md text-stone-800 leading-tight">Lucía María Santos</p>
+<p class="text-xs text-outline font-label-md">ID: LT-2024-115</p>
+</div>
+</div>
+</td>
+<td class="px-lg py-md">
+<span class="bg-[#eee6d8] text-stone-600 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-tighter">Música Clásica</span>
+</td>
+<td class="px-lg py-md font-body-md text-stone-600">Abr 05, 2024</td>
+<td class="px-lg py-md">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span class="text-xs font-bold uppercase text-emerald-700 tracking-wide">Activo</span>
+</div>
+</td>
+<td class="px-lg py-md text-right">
+<div class="flex justify-end gap-2">
+<button class="p-2 text-stone-400 hover:text-primary transition-colors hover:bg-[#f5efe6] rounded-full">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+<button class="p-2 text-stone-400 hover:text-primary transition-colors hover:bg-[#f5efe6] rounded-full">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination Section -->
+<div class="mt-xl flex flex-col md:flex-row justify-between items-center gap-lg">
+<p class="text-stone-500 font-label-md">Mostrando 1 a 4 de 128 estudiantes</p>
+<nav class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center border border-stone-200 text-stone-400 hover:border-primary hover:text-primary transition-colors bg-[#faf7f2]">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center border border-[#E2725B] bg-[#E2725B] text-white font-bold">1</button>
+<button class="w-10 h-10 flex items-center justify-center border border-stone-200 text-stone-600 hover:border-primary transition-colors bg-[#faf7f2]">2</button>
+<button class="w-10 h-10 flex items-center justify-center border border-stone-200 text-stone-600 hover:border-primary transition-colors bg-[#faf7f2]">3</button>
+<span class="px-2 text-stone-400">...</span>
+<button class="w-10 h-10 flex items-center justify-center border border-stone-200 text-stone-600 hover:border-primary transition-colors bg-[#faf7f2]">32</button>
+<button class="w-10 h-10 flex items-center justify-center border border-stone-200 text-stone-400 hover:border-primary hover:text-primary transition-colors bg-[#faf7f2]">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</nav>
+</div>
+</div>
+<!-- Footer Quote / Aesthetic Component -->
+<footer class="max-w-container-max mx-auto px-8 pb-xxl pt-xl">
+<div class="border-l-2 border-primary-container pl-lg py-md bg-[#faf7f2]/50 border-r border-t border-b border-stone-200/30">
+<p class="font-headline-md italic text-stone-700 leading-relaxed">
+                    "En cada trazo, en cada movimiento, reside el alma de nuestra cultura. La educación artística no es un lujo, sino la base de nuestra identidad."
+                </p>
+<p class="mt-2 font-label-md uppercase tracking-[0.2em] text-primary">Dirección Académica</p>
+</div>
+</footer>
+</main>
+</div>
+</body></html>

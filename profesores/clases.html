@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Lucy Tejada Portal | Clases</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+              "tertiary": "#3c6187",
+              "secondary-fixed": "#ffdad3",
+              "primary-fixed": "#ffdad3",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#ffb4a5",
+              "on-tertiary-fixed-variant": "#22496e",
+              "on-background": "#1b1c1c",
+              "tertiary-fixed": "#d0e4ff",
+              "primary-fixed-dim": "#ffb4a5",
+              "primary": "#9f402d",
+              "outline-variant": "#ddc0ba",
+              "on-surface-variant": "#56423e",
+              "surface-tint": "#9f402d",
+              "surface": "#fbf9f8",
+              "on-tertiary": "#ffffff",
+              "tertiary-container": "#7296bf",
+              "surface-container-high": "#eae8e7",
+              "on-primary-container": "#5a0d02",
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "surface-container-low": "#f6f3f2",
+              "on-primary-fixed-variant": "#802918",
+              "on-error-container": "#93000a",
+              "surface-container-highest": "#e4e2e1",
+              "secondary-container": "#fc5f42",
+              "on-surface": "#1b1c1c",
+              "on-secondary-container": "#5d0800",
+              "inverse-on-surface": "#f3f0f0",
+              "inverse-surface": "#303030",
+              "tertiary-fixed-dim": "#a5caf5",
+              "on-tertiary-container": "#002e4f",
+              "on-secondary-fixed": "#3f0400",
+              "on-primary": "#ffffff",
+              "outline": "#89726d",
+              "on-secondary-fixed-variant": "#8e1200",
+              "on-primary-fixed": "#3e0500",
+              "on-tertiary-fixed": "#001d35",
+              "surface-bright": "#fbf9f8",
+              "secondary": "#b32a13",
+              "on-error": "#ffffff",
+              "secondary-fixed-dim": "#ffb4a5",
+              "surface-variant": "#e4e2e1",
+              "surface-dim": "#dcd9d9",
+              "surface-container": "#f0eded",
+              "primary-container": "#e2725b",
+              "background": "#fbf9f8",
+              "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.125rem",
+              "lg": "0.25rem",
+              "xl": "0.5rem",
+              "full": "0.75rem"
+            },
+            "spacing": {
+              "xs": "4px",
+              "gutter": "24px",
+              "md": "16px",
+              "sm": "8px",
+              "unit": "4px",
+              "xxl": "80px",
+              "lg": "24px",
+              "xl": "48px",
+              "container-max": "1280px"
+            },
+            "fontFamily": {
+              "headline-xl": ["Noto Serif"],
+              "label-md": ["Manrope"],
+              "body-md": ["Inter"],
+              "body-lg": ["Inter"],
+              "headline-md": ["Noto Serif"],
+              "headline-lg": ["Noto Serif"]
+            },
+            "fontSize": {
+              "headline-xl": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+              "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+              "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+              "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+              "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }],
+              "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }]
+            }
+          }
+        }
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+      .parchment-texture {
+        background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDj1ts6WdkiHz4QbVX5fZZkTDnIWve470dSUcI3Q17gcImVezOuPyhF0zsyCet5M_GAxQZoTn_fshCUAc_XMNjDOtWftjlx_UGfryC4l3IRLQCUevpoM-Gn78BHwn0fP5AMV4ZSu5b6fUWlXGdjRZiWck0Hi7E5UNCxYxmhKaP_qXiQZdm1qwzyOeu45cSDe6OZddFv7dkduLa_9mBDvC6SFGbMMnxMA5R6RmfsrnoXzQ9eWQ1OcQNcksMUxEVM6JZ5EZ_YNI6KB4o);
+        background-blend-mode: overlay;
+      }
+    </style>
+  </head>
+
+  <body class="bg-surface text-on-background font-body-md min-h-screen flex">
+    <!-- SideNavBar -->
+    <aside class="hidden md:flex flex-col h-screen w-64 border-r border-stone-200 bg-surface-container-low shadow-[10px_0_30px_-15px_rgba(0,0,0,0.03)] sticky top-0 py-10">
+      <div class="px-8 mb-10">
+        <h1 class="font-['Noto_Serif'] italic text-lg text-stone-900">Cultural Center</h1>
+        <p class="font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold text-stone-500 mt-1">Educator Portal</p>
+      </div>
+      <nav class="flex-1 flex flex-col">
+        <a
+          class="text-stone-500 hover:text-tertiary pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold"
+          href="index.html"
+        >
+          <span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+          Dashboard
+        </a>
+        <a class="text-secondary border-l-2 border-secondary bg-surface-variant/30 pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold" href="clases.html">
+          <span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+          My Classes
+        </a>
+        <a
+          class="text-stone-500 hover:text-tertiary pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold"
+          href="estudiantes.html"
+        >
+          <span class="material-symbols-outlined" data-icon="group">group</span>
+          Students
+        </a>
+        <a
+          class="text-stone-500 hover:text-tertiary pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold"
+          href="#"
+        >
+          <span class="material-symbols-outlined" data-icon="how_to_reg">how_to_reg</span>
+          Attendance
+        </a>
+        <a
+          class="text-stone-500 hover:text-tertiary pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold"
+          href="horario.html"
+        >
+          <span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+          Schedule
+        </a>
+        <a
+          class="text-stone-500 hover:text-tertiary pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold"
+          href="#"
+        >
+          <span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+          Evaluations
+        </a>
+        <a
+          class="text-stone-500 hover:text-tertiary pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold"
+          href="#"
+        >
+          <span class="material-symbols-outlined" data-icon="article">article</span>
+          Content
+        </a>
+        <a
+          class="text-stone-500 hover:text-tertiary pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold"
+          href="#"
+        >
+          <span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+          Messages
+        </a>
+        <a
+          class="text-stone-500 hover:text-tertiary pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold"
+          href="#"
+        >
+          <span class="material-symbols-outlined" data-icon="event">event</span>
+          Events
+        </a>
+        <a
+          class="text-stone-500 hover:text-tertiary pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold mt-auto border-t border-stone-200/50 pt-8"
+          href="#"
+        >
+          <span class="material-symbols-outlined" data-icon="person">person</span>
+          Profile
+        </a>
+      </nav>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0 bg-surface">
+      <!-- TopAppBar -->
+      <header class="flex justify-between items-center w-full px-8 py-4 bg-surface border-b border-stone-200/50 sticky top-0 z-10">
+        <div class="flex items-center gap-4">
+          <span class="md:hidden material-symbols-outlined text-stone-800">menu</span>
+          <span class="text-xl font-bold uppercase tracking-widest text-secondary font-['Noto_Serif']">Lucy Tejada Portal</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <div class="hidden sm:flex items-center bg-surface-container rounded-full px-4 py-2 border border-stone-200/50">
+            <span class="material-symbols-outlined text-stone-400 text-sm" data-icon="search">search</span>
+            <input class="bg-transparent border-none focus:ring-0 text-sm font-['Inter'] w-48 placeholder-stone-400" placeholder="Search classes..." type="text" />
+          </div>
+          <div class="flex items-center gap-4 text-stone-800">
+            <button class="material-symbols-outlined active:scale-95 transition-transform" data-icon="notifications">notifications</button>
+            <button class="material-symbols-outlined active:scale-95 transition-transform" data-icon="settings">settings</button>
+            <img
+              alt="Teacher profile photo"
+              class="w-8 h-8 rounded-full border border-stone-200"
+              data-alt="portrait of a professional educator with a warm smile, wearing modern glasses and creative attire in a soft-lit studio"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvtbb8uv0sHLz74hgdAFPHodbQh-q9QHp4y-JKfgdnUGSvbjybHfXH6E8dVbNcYMAe4EIVVQq-t1wpl0nFZgrldLivDtL1NuibZedNv72BhBB30JHZs86e45fgI__dR0Qwj8dGHGDS0GTrDrAUuzMxMZZrwlg6tzEMpahqyuCmUyYbuOYz6KYV0tDXzxsI9sCFtIRX38k5FYpwt6RN28P31a1dj35ppA_9wW7F261TlfXFfaD2CHB2ertDYcFJJIaNuF3pS0hEerM"
+            />
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="p-8 md:p-12 max-w-[1400px] mx-auto w-full">
+        <section class="mb-xxl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-xl">
+            <div>
+              <nav class="flex gap-2 text-stone-400 mb-2 font-['Manrope'] text-[10px] uppercase tracking-widest">
+                <span>Portal</span>
+                <span>/</span>
+                <span class="text-stone-800">My Classes</span>
+              </nav>
+              <h2 class="font-headline-xl text-stone-900">Current Academic Cycle</h2>
+              <p class="text-stone-500 font-['Inter'] mt-2 max-w-xl">
+                Manage your active workshops, student performance, and daily schedules at the Lucy Tejada Cultural Center.
+              </p>
+            </div>
+            <button class="bg-primary text-white font-['Manrope'] uppercase tracking-widest text-xs px-8 py-4 hover:bg-secondary transition-colors shadow-sm">
+              Schedule New Session
+            </button>
+          </div>
+
+          <!-- Featured Quote (Artistic Break) -->
+          <div class="border-l-4 border-primary pl-8 py-6 mb-xl bg-surface-container-lowest parchment-texture">
+            <p class="font-headline-md italic text-stone-700">"El arte es una forma de libertad que debemos enseñar a heredar."</p>
+            <cite class="block mt-2 font-['Manrope'] uppercase tracking-widest text-[10px] text-stone-500">— Lucy Tejada</cite>
+          </div>
+
+          <!-- Class Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Class Card 1 -->
+            <div class="bg-surface-container-low p-8 shadow-[0_20px_40px_-20px_rgba(0,0,0,0.05)] hover:shadow-[0_30px_60px_-30px_rgba(0,0,0,0.1)] transition-all duration-500 flex flex-col h-full group border border-stone-200/30">
+              <div class="flex justify-between items-start mb-6">
+                <span class="bg-tertiary/10 text-tertiary text-[10px] font-['Manrope'] uppercase tracking-widest px-3 py-1 rounded-full">Active</span>
+                <span class="material-symbols-outlined text-stone-300 group-hover:text-primary transition-colors" data-icon="more_vert">more_vert</span>
+              </div>
+              <h3 class="font-headline-lg text-stone-900 mb-4">Danza Contemporánea II</h3>
+              <div class="space-y-4 flex-1">
+                <div class="flex items-center gap-3 text-stone-600">
+                  <span class="material-symbols-outlined text-[20px]" data-icon="calendar_month">calendar_month</span>
+                  <span class="font-['Inter'] text-sm">Mon / Wed • 4:00 PM - 6:00 PM</span>
+                </div>
+                <div class="flex items-center gap-3 text-stone-600">
+                  <span class="material-symbols-outlined text-[20px]" data-icon="group">group</span>
+                  <span class="font-['Inter'] text-sm">18 Students Enrolled</span>
+                </div>
+                <div class="flex items-center gap-3 text-stone-600">
+                  <span class="material-symbols-outlined text-[20px]" data-icon="location_on">location_on</span>
+                  <span class="font-['Inter'] text-sm">Salón de Espejos, Floor 3</span>
+                </div>
+              </div>
+              <div class="mt-8 pt-8 border-t border-stone-200/50 flex gap-4">
+                <button class="flex-1 border border-stone-800 text-stone-800 font-['Manrope'] uppercase tracking-widest text-[10px] py-3 hover:bg-stone-800 hover:text-white transition-all">
+                  View Details
+                </button>
+                <button class="flex-1 bg-primary text-white font-['Manrope'] uppercase tracking-widest text-[10px] py-3 hover:bg-secondary transition-all">
+                  Attendance
+                </button>
+              </div>
+            </div>
+
+            <!-- Class Card 2 -->
+            <div class="bg-surface-container-low p-8 shadow-[0_20px_40px_-20px_rgba(0,0,0,0.05)] hover:shadow-[0_30px_60px_-30px_rgba(0,0,0,0.1)] transition-all duration-500 flex flex-col h-full group border border-stone-200/30">
+              <div class="flex justify-between items-start mb-6">
+                <span class="bg-tertiary/10 text-tertiary text-[10px] font-['Manrope'] uppercase tracking-widest px-3 py-1 rounded-full">Active</span>
+                <span class="material-symbols-outlined text-stone-300 group-hover:text-primary transition-colors" data-icon="more_vert">more_vert</span>
+              </div>
+              <h3 class="font-headline-lg text-stone-900 mb-4">Teatro Creativo</h3>
+              <div class="space-y-4 flex-1">
+                <div class="flex items-center gap-3 text-stone-600">
+                  <span class="material-symbols-outlined text-[20px]" data-icon="calendar_month">calendar_month</span>
+                  <span class="font-['Inter'] text-sm">Tue / Thu • 2:00 PM - 4:00 PM</span>
+                </div>
+                <div class="flex items-center gap-3 text-stone-600">
+                  <span class="material-symbols-outlined text-[20px]" data-icon="group">group</span>
+                  <span class="font-['Inter'] text-sm">12 Students Enrolled</span>
+                </div>
+                <div class="flex items-center gap-3 text-stone-600">
+                  <span class="material-symbols-outlined text-[20px]" data-icon="location_on">location_on</span>
+                  <span class="font-['Inter'] text-sm">Auditorio Principal</span>
+                </div>
+              </div>
+              <div class="mt-8 pt-8 border-t border-stone-200/50 flex gap-4">
+                <button class="flex-1 border border-stone-800 text-stone-800 font-['Manrope'] uppercase tracking-widest text-[10px] py-3 hover:bg-stone-800 hover:text-white transition-all">
+                  View Details
+                </button>
+                <button class="flex-1 bg-primary text-white font-['Manrope'] uppercase tracking-widest text-[10px] py-3 hover:bg-secondary transition-all">
+                  Attendance
+                </button>
+              </div>
+            </div>
+
+            <!-- Class Card 3 -->
+            <div class="bg-surface-container-low p-8 shadow-[0_20px_40px_-20px_rgba(0,0,0,0.05)] hover:shadow-[0_30px_60px_-30px_rgba(0,0,0,0.1)] transition-all duration-500 flex flex-col h-full group border border-stone-200/30">
+              <div class="flex justify-between items-start mb-6">
+                <span class="bg-surface-container-high text-stone-500 text-[10px] font-['Manrope'] uppercase tracking-widest px-3 py-1 rounded-full">Completed</span>
+                <span class="material-symbols-outlined text-stone-300 group-hover:text-primary transition-colors" data-icon="more_vert">more_vert</span>
+              </div>
+              <h3 class="font-headline-lg text-stone-900 mb-4">Apreciación del Arte</h3>
+              <div class="space-y-4 flex-1">
+                <div class="flex items-center gap-3 text-stone-400 italic">
+                  <span class="material-symbols-outlined text-[20px]" data-icon="calendar_month">calendar_month</span>
+                  <span class="font-['Inter'] text-sm">Saturday • 10:00 AM - 1:00 PM</span>
+                </div>
+                <div class="flex items-center gap-3 text-stone-400 italic">
+                  <span class="material-symbols-outlined text-[20px]" data-icon="group">group</span>
+                  <span class="font-['Inter'] text-sm">25 Students Completed</span>
+                </div>
+                <div class="flex items-center gap-3 text-stone-400 italic">
+                  <span class="material-symbols-outlined text-[20px]" data-icon="location_on">location_on</span>
+                  <span class="font-['Inter'] text-sm">Sala de Conferencias B</span>
+                </div>
+              </div>
+              <div class="mt-8 pt-8 border-t border-stone-200/50 flex gap-4">
+                <button class="flex-1 border border-stone-800 text-stone-800 font-['Manrope'] uppercase tracking-widest text-[10px] py-3 hover:bg-stone-800 hover:text-white transition-all">
+                  Final Report
+                </button>
+                <button class="flex-1 bg-surface-container-highest text-stone-400 cursor-not-allowed font-['Manrope'] uppercase tracking-widest text-[10px] py-3" disabled>
+                  Closed
+                </button>
+              </div>
+            </div>
+
+            <!-- Class Card 4 -->
+            <div class="bg-surface-container-low p-8 shadow-[0_20px_40px_-20px_rgba(0,0,0,0.05)] hover:shadow-[0_30px_60px_-30px_rgba(0,0,0,0.1)] transition-all duration-500 flex flex-col h-full group border border-stone-200/30">
+              <div class="flex justify-between items-start mb-6">
+                <span class="bg-tertiary/10 text-tertiary text-[10px] font-['Manrope'] uppercase tracking-widest px-3 py-1 rounded-full">Active</span>
+                <span class="material-symbols-outlined text-stone-300 group-hover:text-primary transition-colors" data-icon="more_vert">more_vert</span>
+              </div>
+              <h3 class="font-headline-lg text-stone-900 mb-4">Pintura al Óleo I</h3>
+              <div class="space-y-4 flex-1">
+                <div class="flex items-center gap-3 text-stone-600">
+                  <span class="material-symbols-outlined text-[20px]" data-icon="calendar_month">calendar_month</span>
+                  <span class="font-['Inter'] text-sm">Friday • 3:00 PM - 7:00 PM</span>
+                </div>
+                <div class="flex items-center gap-3 text-stone-600">
+                  <span class="material-symbols-outlined text-[20px]" data-icon="group">group</span>
+                  <span class="font-['Inter'] text-sm">10 Students Enrolled</span>
+                </div>
+                <div class="flex items-center gap-3 text-stone-600">
+                  <span class="material-symbols-outlined text-[20px]" data-icon="location_on">location_on</span>
+                  <span class="font-['Inter'] text-sm">Taller de Pintura #2</span>
+                </div>
+              </div>
+              <div class="mt-8 pt-8 border-t border-stone-200/50 flex gap-4">
+                <button class="flex-1 border border-stone-800 text-stone-800 font-['Manrope'] uppercase tracking-widest text-[10px] py-3 hover:bg-stone-800 hover:text-white transition-all">
+                  View Details
+                </button>
+                <button class="flex-1 bg-primary text-white font-['Manrope'] uppercase tracking-widest text-[10px] py-3 hover:bg-secondary transition-all">
+                  Attendance
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Quick Stats Section (Editorial Layout) -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center py-xl border-t border-stone-200/50">
+          <div class="lg:col-span-4">
+            <h4 class="font-['Manrope'] uppercase tracking-[0.2em] text-xs text-primary mb-2">Teaching Progress</h4>
+            <p class="font-headline-md text-stone-900 leading-tight">Overview of your current academic footprint in the cultural center.</p>
+          </div>
+          <div class="lg:col-span-8 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div>
+              <span class="block font-headline-xl text-tertiary">04</span>
+              <span class="block font-['Inter'] text-xs text-stone-500 uppercase tracking-widest">Active Classes</span>
+            </div>
+            <div>
+              <span class="block font-headline-xl text-tertiary">65</span>
+              <span class="block font-['Inter'] text-xs text-stone-500 uppercase tracking-widest">Total Students</span>
+            </div>
+            <div>
+              <span class="block font-headline-xl text-tertiary">92%</span>
+              <span class="block font-['Inter'] text-xs text-stone-500 uppercase tracking-widest">Avg. Attendance</span>
+            </div>
+            <div>
+              <span class="block font-headline-xl text-tertiary">14</span>
+              <span class="block font-['Inter'] text-xs text-stone-500 uppercase tracking-widest">Weekly Hours</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="md:hidden fixed bottom-0 left-0 right-0 bg-surface border-t border-stone-200/50 flex justify-around py-3 px-4 z-20">
+      <a class="flex flex-col items-center gap-1 text-stone-500" href="index.html">
+        <span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+        <span class="text-[9px] font-['Manrope'] font-bold">HOME</span>
+      </a>
+      <a class="flex flex-col items-center gap-1 text-secondary" href="clases.html">
+        <span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+        <span class="text-[9px] font-['Manrope'] font-bold">CLASSES</span>
+      </a>
+      <a class="flex flex-col items-center gap-1 text-stone-500" href="estudiantes.html">
+        <span class="material-symbols-outlined" data-icon="group">group</span>
+        <span class="text-[9px] font-['Manrope'] font-bold">STUDENTS</span>
+      </a>
+      <a class="flex flex-col items-center gap-1 text-stone-500" href="horario.html">
+        <span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+        <span class="text-[9px] font-['Manrope'] font-bold">CALENDAR</span>
+      </a>
+    </nav>
+  </body>
+</html>

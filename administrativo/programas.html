@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        body {
+            background-color: #f7f3f0; /* Heritage Minimalism Beige */
+            color: #1b1c1c;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-container": "#fc5f42",
+                      "outline-variant": "#ddc0ba",
+                      "primary-container": "#e2725b",
+                      "inverse-surface": "#303030",
+                      "secondary": "#b32a13",
+                      "surface-container": "#eee8e4", /* Sophisticated cream */
+                      "on-background": "#1b1c1c",
+                      "on-secondary-fixed": "#3f0400",
+                      "outline": "#89726d",
+                      "primary": "#9f402d",
+                      "error-container": "#ffdad6",
+                      "surface-container-high": "#e5dfda",
+                      "primary-fixed": "#ffdad3",
+                      "on-secondary-fixed-variant": "#8e1200",
+                      "error": "#ba1a1a",
+                      "tertiary-container": "#7296bf",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed": "#d0e4ff",
+                      "surface-bright": "#f7f3f0",
+                      "on-error": "#ffffff",
+                      "on-secondary-container": "#5d0800",
+                      "surface-tint": "#9f402d",
+                      "on-primary-fixed": "#3e0500",
+                      "primary-fixed-dim": "#ffb4a5",
+                      "on-tertiary-fixed-variant": "#22496e",
+                      "inverse-on-surface": "#f3f0f0",
+                      "background": "#f7f3f0",
+                      "on-primary-container": "#5a0d02",
+                      "surface-dim": "#dbd7d2",
+                      "tertiary": "#3c6187",
+                      "on-surface": "#1b1c1c",
+                      "on-tertiary-fixed": "#001d35",
+                      "on-error-container": "#93000a",
+                      "inverse-primary": "#ffb4a5",
+                      "surface-container-lowest": "#fcfaf9",
+                      "surface-container-low": "#f2edeb",
+                      "secondary-fixed": "#ffdad3",
+                      "on-surface-variant": "#56423e",
+                      "secondary-fixed-dim": "#ffb4a5",
+                      "on-tertiary-container": "#002e4f",
+                      "surface": "#f7f3f0",
+                      "on-secondary": "#ffffff",
+                      "surface-container-highest": "#dfd9d4",
+                      "on-primary": "#ffffff",
+                      "surface-variant": "#e5dfda",
+                      "tertiary-fixed-dim": "#a5caf5",
+                      "on-primary-fixed-variant": "#802918"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "lg": "24px",
+                      "container-max": "1280px",
+                      "xs": "4px",
+                      "unit": "4px",
+                      "xxl": "80px",
+                      "xl": "48px",
+                      "gutter": "24px",
+                      "sm": "8px",
+                      "md": "16px"
+              },
+              "fontFamily": {
+                      "headline-xl": ["Noto Serif"],
+                      "body-md": ["Inter"],
+                      "label-md": ["Manrope"],
+                      "body-lg": ["Inter"],
+                      "headline-md": ["Noto Serif"],
+                      "headline-lg": ["Noto Serif"]
+              },
+              "fontSize": {
+                      "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                      "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="font-body-md text-on-surface bg-background min-h-screen flex">
+<!-- SideNavBar Component -->
+<aside class="hidden md:flex flex-col h-screen w-64 border-r border-stone-200/50 bg-[#F2EDEB] py-10 sticky top-0 shadow-[10px_0_30px_-15px_rgba(0,0,0,0.05)]">
+<div class="px-8 mb-12">
+<h1 class="font-headline-md italic text-stone-900 mb-1">Cultural Center</h1>
+<p class="font-label-md uppercase tracking-[0.15em] text-[11px] font-bold text-primary">Educator Portal</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="text-stone-500 hover:text-primary pl-4 py-3 flex items-center gap-3 hover:bg-[#E5DFDA] transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="index.html">
+<span class="material-symbols-outlined">dashboard</span>
+            Dashboard
+        </a>
+<a class="text-primary border-l-2 border-primary bg-[#E5DFDA] pl-4 py-3 flex items-center gap-3 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="programas.html">
+<span class="material-symbols-outlined">menu_book</span>
+            My Classes
+        </a>
+<a class="text-stone-500 hover:text-primary pl-4 py-3 flex items-center gap-3 hover:bg-[#E5DFDA] transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="estudiantes.html">
+<span class="material-symbols-outlined">group</span>
+            Students
+        </a>
+<a class="text-stone-500 hover:text-primary pl-4 py-3 flex items-center gap-3 hover:bg-[#E5DFDA] transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+<span class="material-symbols-outlined">how_to_reg</span>
+            Attendance
+        </a>
+<a class="text-stone-500 hover:text-primary pl-4 py-3 flex items-center gap-3 hover:bg-[#E5DFDA] transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+            Schedule
+        </a>
+<a class="text-stone-500 hover:text-primary pl-4 py-3 flex items-center gap-3 hover:bg-[#E5DFDA] transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="reportes.html">
+<span class="material-symbols-outlined">analytics</span>
+            Evaluations
+        </a>
+<a class="text-stone-500 hover:text-primary pl-4 py-3 flex items-center gap-3 hover:bg-[#E5DFDA] transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+<span class="material-symbols-outlined">article</span>
+            Content
+        </a>
+<a class="text-stone-500 hover:text-primary pl-4 py-3 flex items-center gap-3 hover:bg-[#E5DFDA] transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+            Messages
+        </a>
+<a class="text-stone-500 hover:text-primary pl-4 py-3 flex items-center gap-3 hover:bg-[#E5DFDA] transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+<span class="material-symbols-outlined">event</span>
+            Events
+        </a>
+<a class="text-stone-500 hover:text-primary pl-4 py-3 flex items-center gap-3 hover:bg-[#E5DFDA] transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+<span class="material-symbols-outlined">person</span>
+            Profile
+        </a>
+</nav>
+</aside>
+<div class="flex-1 flex flex-col">
+<!-- TopAppBar Component -->
+<header class="bg-[#F2EDEB] border-b border-stone-200/50 flex justify-between items-center w-full px-8 py-4 sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="text-xl font-bold uppercase tracking-widest text-[#E2725B] font-headline-md">Lucy Tejada Portal</div>
+<div class="hidden md:flex items-center bg-surface-container-low px-4 py-2 rounded-full border border-outline/10">
+<span class="material-symbols-outlined text-outline">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm font-body-md ml-2 w-64" placeholder="Buscar programas..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-stone-500 hover:text-[#E2725B] transition-colors"><span class="material-symbols-outlined">notifications</span></button>
+<button class="text-stone-500 hover:text-[#E2725B] transition-colors"><span class="material-symbols-outlined">settings</span></button>
+<div class="h-10 w-10 rounded-full overflow-hidden bg-stone-200">
+<img alt="Teacher profile photo" class="h-full w-full object-cover" data-alt="professional headshot of a female educator with a friendly smile, warm studio lighting, neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOR6KSNgPNle3Zfw3lMLLzftWSB5AghNvI305VUmLloyqSp3dv8k3Dmp_S3Hdd1N-zVbVabNPR5Nb8DSl9BB2u-uw9LirfeGzPFYp0Zk0VRvoUBZ2zujkO3m_cl9aWZEZI4ER8J_yrQG26BrvahZxHOibBr2gX0GanhIAYmWSBsRgb0_MvntlDDTVwtHHFJn-81pQTHtESM7tTLVQRbvNMn4v_l6jxHFXXkdB_pVR5ApTt4fNBBIAalwbXdv5roi-l2awZdR9SPzk"/>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="p-8 md:p-12 max-w-7xl mx-auto w-full space-y-xl">
+<!-- Page Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h2 class="font-headline-xl text-stone-900 mb-2">Programas y Matrículas</h2>
+<p class="font-body-lg text-stone-500 max-w-2xl">Gestión centralizada de la oferta académica y procesos de inscripción del centro cultural.</p>
+</div>
+<button class="bg-primary text-white font-label-md uppercase tracking-widest px-8 py-4 flex items-center gap-3 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">add</span>
+                Crear Nuevo Programa
+            </button>
+</div>
+<!-- Enrollment Banner -->
+<section class="bg-[#F2EDEB] border border-stone-200/50 p-8 flex flex-col md:flex-row items-center justify-between shadow-sm relative overflow-hidden">
+<div class="absolute top-0 left-0 w-1 h-full bg-primary-container"></div>
+<div class="flex items-center gap-6">
+<div class="h-16 w-16 rounded-full bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-4xl">campaign</span>
+</div>
+<div>
+<h3 class="font-headline-md text-stone-800">Periodo de Inscripciones Julio 2024: <span class="text-primary font-bold">Abierto</span></h3>
+<p class="font-body-md text-stone-500 mt-1">El proceso de matriculación para el segundo semestre está activo hasta el 15 de julio.</p>
+</div>
+</div>
+<div class="flex items-center gap-8 mt-6 md:mt-0">
+<div class="flex items-center gap-3">
+<span class="font-label-md text-stone-400">Estado:</span>
+<div class="relative inline-flex items-center cursor-pointer">
+<div class="w-12 h-6 bg-primary-container rounded-full transition-colors"></div>
+<div class="absolute left-7 w-4 h-4 bg-white rounded-full transition-transform"></div>
+</div>
+</div>
+<a class="flex items-center gap-2 text-stone-800 hover:text-primary transition-colors font-label-md border-b border-stone-800 hover:border-primary pb-1" href="#">
+<span class="material-symbols-outlined text-sm">settings_applications</span>
+                    Ajustes del Periodo
+                </a>
+</div>
+</section>
+<!-- Featured Quote -->
+<div class="py-lg">
+<blockquote class="border-l-4 border-primary-container pl-8 py-4 italic font-headline-md text-stone-700 bg-surface-container-low/30">
+                "El arte no es un espejo para reflejar el mundo, sino un martillo para darle forma."
+                <footer class="mt-4 font-label-md not-italic uppercase tracking-widest text-stone-500">— Lucy Tejada</footer>
+</blockquote>
+</div>
+<!-- Program Cards Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-lg">
+<!-- Card: Danza -->
+<div class="bg-[#F2EDEB] hover:shadow-lg transition-all duration-300 p-8 flex flex-col h-full group">
+<div class="flex justify-between items-start mb-8">
+<div>
+<span class="font-label-md text-tertiary-container bg-tertiary-container/10 px-3 py-1 rounded-full text-xs uppercase tracking-tighter mb-4 inline-block">Artes Vivas</span>
+<h3 class="font-headline-lg text-stone-900">Danza</h3>
+</div>
+<div class="h-12 w-12 rounded-lg bg-surface-container flex items-center justify-center group-hover:bg-primary-container/10 transition-colors">
+<span class="material-symbols-outlined text-stone-400 group-hover:text-primary-container">directions_run</span>
+</div>
+</div>
+<div class="space-y-6 flex-1">
+<div class="flex items-center justify-between border-b border-stone-200/50 pb-3">
+<span class="text-stone-500 font-label-md">Coordinador</span>
+<span class="text-stone-900 font-medium">Elena Martínez</span>
+</div>
+<div class="flex items-center justify-between border-b border-stone-200/50 pb-3">
+<span class="text-stone-500 font-label-md">Clases Totales</span>
+<span class="text-stone-900 font-medium">24 Grupos</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-stone-500 font-label-md">Matrículas Activas</span>
+<span class="text-primary font-bold">382 / 400</span>
+</div>
+</div>
+<div class="mt-8">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs font-label-md uppercase text-stone-400">Capacidad Total</span>
+<span class="text-xs font-bold text-stone-800">95%</span>
+</div>
+<div class="w-full bg-stone-300/50 h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full" style="width: 95%"></div>
+</div>
+</div>
+</div>
+<!-- Card: Teatro -->
+<div class="bg-[#F2EDEB] hover:shadow-lg transition-all duration-300 p-8 flex flex-col h-full group">
+<div class="flex justify-between items-start mb-8">
+<div>
+<span class="font-label-md text-tertiary-container bg-tertiary-container/10 px-3 py-1 rounded-full text-xs uppercase tracking-tighter mb-4 inline-block">Artes Escénicas</span>
+<h3 class="font-headline-lg text-stone-900">Teatro</h3>
+</div>
+<div class="h-12 w-12 rounded-lg bg-surface-container flex items-center justify-center group-hover:bg-primary-container/10 transition-colors">
+<span class="material-symbols-outlined text-stone-400 group-hover:text-primary-container">theaters</span>
+</div>
+</div>
+<div class="space-y-6 flex-1">
+<div class="flex items-center justify-between border-b border-stone-200/50 pb-3">
+<span class="text-stone-500 font-label-md">Coordinador</span>
+<span class="text-stone-900 font-medium">Roberto Sierra</span>
+</div>
+<div class="flex items-center justify-between border-b border-stone-200/50 pb-3">
+<span class="text-stone-500 font-label-md">Clases Totales</span>
+<span class="text-stone-900 font-medium">12 Grupos</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-stone-500 font-label-md">Matrículas Activas</span>
+<span class="text-primary font-bold">145 / 200</span>
+</div>
+</div>
+<div class="mt-8">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs font-label-md uppercase text-stone-400">Capacidad Total</span>
+<span class="text-xs font-bold text-stone-800">72%</span>
+</div>
+<div class="w-full bg-stone-300/50 h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full" style="width: 72%"></div>
+</div>
+</div>
+</div>
+<!-- Card: Música -->
+<div class="bg-[#F2EDEB] hover:shadow-lg transition-all duration-300 p-8 flex flex-col h-full group">
+<div class="flex justify-between items-start mb-8">
+<div>
+<span class="font-label-md text-tertiary-container bg-tertiary-container/10 px-3 py-1 rounded-full text-xs uppercase tracking-tighter mb-4 inline-block">Artes Sonoras</span>
+<h3 class="font-headline-lg text-stone-900">Música</h3>
+</div>
+<div class="h-12 w-12 rounded-lg bg-surface-container flex items-center justify-center group-hover:bg-primary-container/10 transition-colors">
+<span class="material-symbols-outlined text-stone-400 group-hover:text-primary-container">music_note</span>
+</div>
+</div>
+<div class="space-y-6 flex-1">
+<div class="flex items-center justify-between border-b border-stone-200/50 pb-3">
+<span class="text-stone-500 font-label-md">Coordinador</span>
+<span class="text-stone-900 font-medium">Clarissa Vale</span>
+</div>
+<div class="flex items-center justify-between border-b border-stone-200/50 pb-3">
+<span class="text-stone-500 font-label-md">Clases Totales</span>
+<span class="text-stone-900 font-medium">32 Grupos</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-stone-500 font-label-md">Matrículas Activas</span>
+<span class="text-primary font-bold">512 / 550</span>
+</div>
+</div>
+<div class="mt-8">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs font-label-md uppercase text-stone-400">Capacidad Total</span>
+<span class="text-xs font-bold text-stone-800">93%</span>
+</div>
+<div class="w-full bg-stone-300/50 h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full" style="width: 93%"></div>
+</div>
+</div>
+</div>
+<!-- Card: Artes Visuales -->
+<div class="bg-[#F2EDEB] hover:shadow-lg transition-all duration-300 p-8 flex flex-col h-full group">
+<div class="flex justify-between items-start mb-8">
+<div>
+<span class="font-label-md text-tertiary-container bg-tertiary-container/10 px-3 py-1 rounded-full text-xs uppercase tracking-tighter mb-4 inline-block">Artes Plásticas</span>
+<h3 class="font-headline-lg text-stone-900">Artes Visuales</h3>
+</div>
+<div class="h-12 w-12 rounded-lg bg-surface-container flex items-center justify-center group-hover:bg-primary-container/10 transition-colors">
+<span class="material-symbols-outlined text-stone-400 group-hover:text-primary-container">palette</span>
+</div>
+</div>
+<div class="space-y-6 flex-1">
+<div class="flex items-center justify-between border-b border-stone-200/50 pb-3">
+<span class="text-stone-500 font-label-md">Coordinador</span>
+<span class="text-stone-900 font-medium">Lucas Gaviria</span>
+</div>
+<div class="flex items-center justify-between border-b border-stone-200/50 pb-3">
+<span class="text-stone-500 font-label-md">Clases Totales</span>
+<span class="text-stone-900 font-medium">18 Grupos</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-stone-500 font-label-md">Matrículas Activas</span>
+<span class="text-primary font-bold">210 / 300</span>
+</div>
+</div>
+<div class="mt-8">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs font-label-md uppercase text-stone-400">Capacidad Total</span>
+<span class="text-xs font-bold text-stone-800">70%</span>
+</div>
+<div class="w-full bg-stone-300/50 h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full" style="width: 70%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Operational Details Table -->
+<div class="mt-xl">
+<div class="flex items-center justify-between mb-8">
+<h3 class="font-headline-md text-stone-800">Últimas Solicitudes de Matrícula</h3>
+<button class="text-tertiary font-label-md uppercase tracking-wider hover:underline">Ver todas las solicitudes</button>
+</div>
+<div class="bg-surface-container-low border border-stone-200 overflow-hidden">
+<table class="w-full text-left">
+<thead class="bg-surface-container-high border-b border-stone-200">
+<tr>
+<th class="px-6 py-4 font-label-md text-xs uppercase text-stone-500">Estudiante</th>
+<th class="px-6 py-4 font-label-md text-xs uppercase text-stone-500">Programa</th>
+<th class="px-6 py-4 font-label-md text-xs uppercase text-stone-500">Fecha</th>
+<th class="px-6 py-4 font-label-md text-xs uppercase text-stone-500">Estado</th>
+<th class="px-6 py-4 font-label-md text-xs uppercase text-stone-500"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-stone-200/50">
+<tr>
+<td class="px-6 py-4 font-medium text-stone-900">Valentina Ríos</td>
+<td class="px-6 py-4 text-stone-600">Pintura Óleo II</td>
+<td class="px-6 py-4 text-stone-500">Jun 12, 2024</td>
+<td class="px-6 py-4">
+<span class="px-2 py-1 bg-green-100 text-green-700 text-[10px] font-bold uppercase rounded">Aprobada</span>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="text-stone-400 hover:text-primary"><span class="material-symbols-outlined">more_vert</span></button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 font-medium text-stone-900">Mateo Castaño</td>
+<td class="px-6 py-4 text-stone-600">Ensamble Vientos</td>
+<td class="px-6 py-4 text-stone-500">Jun 11, 2024</td>
+<td class="px-6 py-4">
+<span class="px-2 py-1 bg-yellow-100 text-yellow-700 text-[10px] font-bold uppercase rounded">Pendiente</span>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="text-stone-400 hover:text-primary"><span class="material-symbols-outlined">more_vert</span></button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 font-medium text-stone-900">Sofía Jaramillo</td>
+<td class="px-6 py-4 text-stone-600">Ballet Clásico I</td>
+<td class="px-6 py-4 text-stone-500">Jun 10, 2024</td>
+<td class="px-6 py-4">
+<span class="px-2 py-1 bg-green-100 text-green-700 text-[10px] font-bold uppercase rounded">Aprobada</span>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="text-stone-400 hover:text-primary"><span class="material-symbols-outlined">more_vert</span></button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</main>
+</div>
+<!-- Mobile Bottom Navigation Shell -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-[#F2EDEB] border-t border-stone-200/50 flex justify-around items-center py-3 z-50">
+<a class="flex flex-col items-center gap-1 text-primary" href="programas.html">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Programas</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-stone-400" href="programas.html">
+<span class="material-symbols-outlined">how_to_reg</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Matrículas</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-stone-400" href="reportes.html">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Reportes</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-stone-400" href="index.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Mi Cuenta</span>
+</a>
+</nav>
+</body></html>

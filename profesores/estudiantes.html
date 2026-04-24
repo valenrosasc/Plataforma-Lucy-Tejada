@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Lucy Tejada Portal | Students</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+              "tertiary": "#3c6187",
+              "secondary-fixed": "#ffdad3",
+              "primary-fixed": "#ffdad3",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#ffb4a5",
+              "on-tertiary-fixed-variant": "#22496e",
+              "on-background": "#1b1c1c",
+              "tertiary-fixed": "#d0e4ff",
+              "primary-fixed-dim": "#ffb4a5",
+              "primary": "#9f402d",
+              "outline-variant": "#ddc0ba",
+              "on-surface-variant": "#56423e",
+              "surface-tint": "#9f402d",
+              "surface": "#fbf9f8",
+              "on-tertiary": "#ffffff",
+              "tertiary-container": "#7296bf",
+              "surface-container-high": "#eae8e7",
+              "on-primary-container": "#5a0d02",
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "surface-container-low": "#f6f3f2",
+              "on-primary-fixed-variant": "#802918",
+              "on-error-container": "#93000a",
+              "surface-container-highest": "#e4e2e1",
+              "secondary-container": "#fc5f42",
+              "on-surface": "#1b1c1c",
+              "on-secondary-container": "#5d0800",
+              "inverse-on-surface": "#f3f0f0",
+              "inverse-surface": "#303030",
+              "tertiary-fixed-dim": "#a5caf5",
+              "on-tertiary-container": "#002e4f",
+              "on-secondary-fixed": "#3f0400",
+              "on-primary": "#ffffff",
+              "outline": "#89726d",
+              "on-secondary-fixed-variant": "#8e1200",
+              "on-primary-fixed": "#3e0500",
+              "on-tertiary-fixed": "#001d35",
+              "surface-bright": "#fbf9f8",
+              "secondary": "#b32a13",
+              "on-error": "#ffffff",
+              "secondary-fixed-dim": "#ffb4a5",
+              "surface-variant": "#e4e2e1",
+              "surface-dim": "#dcd9d9",
+              "surface-container": "#f0eded",
+              "primary-container": "#e2725b",
+              "background": "#fbf9f8",
+              "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.125rem",
+              "lg": "0.25rem",
+              "xl": "0.5rem",
+              "full": "0.75rem"
+            },
+            "spacing": {
+              "xs": "4px",
+              "gutter": "24px",
+              "md": "16px",
+              "sm": "8px",
+              "unit": "4px",
+              "xxl": "80px",
+              "lg": "24px",
+              "xl": "48px",
+              "container-max": "1280px"
+            },
+            "fontFamily": {
+              "headline-xl": ["Noto Serif"],
+              "label-md": ["Manrope"],
+              "body-md": ["Inter"],
+              "body-lg": ["Inter"],
+              "headline-md": ["Noto Serif"],
+              "headline-lg": ["Noto Serif"]
+            },
+            "fontSize": {
+              "headline-xl": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+              "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+              "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+              "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+              "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }],
+              "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }]
+            }
+          }
+        }
+      };
+    </script>
+    <style>
+      body {
+        background-color: #fbf9f8;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .grain-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 9999;
+        opacity: 0.03;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      }
+    </style>
+  </head>
+
+  <body class="font-body-md text-on-background flex h-screen overflow-hidden">
+    <div class="grain-overlay"></div>
+
+    <aside class="bg-surface-container-low dark:bg-stone-950 flex flex-col h-full py-10 h-screen w-64 border-r border-stone-200/50 dark:border-stone-800 shadow-[10px_0_30px_-15px_rgba(0,0,0,0.05)] z-20 shrink-0">
+      <div class="px-8 mb-12">
+        <div class="flex items-center gap-3 mb-2">
+          <img
+            alt="Institution seal"
+            class="w-8 h-8 opacity-80"
+            data-alt="Traditional terracotta seal of a cultural center with minimalist line art representing local heritage and art"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR1kSPCa9dUbqJ9pqcEgTiLK6EtLXjogxBhcVbNvX7VwSrgATZ2vI8GaR_P73EnmqqS4JVZoKLMLEKaY52n0xKR1S8z_vkw3EYEauBKd7NZ3HunJZOiB9Mc6FEDsa5UwcTVKFq_0t03OudBN7mlT7A2CW9WTKYthFJaZ0yErIhpoNoXL5PBEj4D6ZwpTQqwKqTFPGbkL_sVac84EmBAgEy49gmCMnJ8q00-Z_mfdAusLXvGLhJPrKafG0aL4vm9n7qHy1LYy2mw0s"
+          />
+          <h1 class="font-['Noto_Serif'] italic text-lg text-stone-900 dark:text-stone-100">Cultural Center</h1>
+        </div>
+        <p class="font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold text-[#E2725B]">Educator Portal</p>
+      </div>
+
+      <nav class="flex-1 overflow-y-auto">
+        <div class="flex flex-col gap-1">
+          <a
+            class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold transition-all duration-300 hover:bg-surface dark:hover:bg-stone-900"
+            href="index.html"
+          >
+            <span class="material-symbols-outlined text-lg" data-icon="dashboard">dashboard</span>
+            <span>Dashboard</span>
+          </a>
+          <a
+            class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold transition-all duration-300 hover:bg-surface dark:hover:bg-stone-900"
+            href="clases.html"
+          >
+            <span class="material-symbols-outlined text-lg" data-icon="menu_book">menu_book</span>
+            <span>My Classes</span>
+          </a>
+          <a
+            class="text-[#E2725B] border-l-2 border-[#E2725B] bg-surface/50 dark:bg-stone-900/50 pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold transition-all duration-300"
+            href="estudiantes.html"
+          >
+            <span class="material-symbols-outlined text-lg" data-icon="group" style="font-variation-settings: 'FILL' 1;">group</span>
+            <span>Students</span>
+          </a>
+          <a
+            class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold transition-all duration-300 hover:bg-surface dark:hover:bg-stone-900"
+            href="#"
+          >
+            <span class="material-symbols-outlined text-lg" data-icon="how_to_reg">how_to_reg</span>
+            <span>Attendance</span>
+          </a>
+          <a
+            class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold transition-all duration-300 hover:bg-surface dark:hover:bg-stone-900"
+            href="horario.html"
+          >
+            <span class="material-symbols-outlined text-lg" data-icon="calendar_month">calendar_month</span>
+            <span>Schedule</span>
+          </a>
+          <a
+            class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold transition-all duration-300 hover:bg-surface dark:hover:bg-stone-900"
+            href="#"
+          >
+            <span class="material-symbols-outlined text-lg" data-icon="analytics">analytics</span>
+            <span>Evaluations</span>
+          </a>
+          <a
+            class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold transition-all duration-300 hover:bg-surface dark:hover:bg-stone-900"
+            href="#"
+          >
+            <span class="material-symbols-outlined text-lg" data-icon="article">article</span>
+            <span>Content</span>
+          </a>
+          <a
+            class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold transition-all duration-300 hover:bg-surface dark:hover:bg-stone-900"
+            href="#"
+          >
+            <span class="material-symbols-outlined text-lg" data-icon="chat_bubble">chat_bubble</span>
+            <span>Messages</span>
+          </a>
+          <a
+            class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold transition-all duration-300 hover:bg-surface dark:hover:bg-stone-900"
+            href="#"
+          >
+            <span class="material-symbols-outlined text-lg" data-icon="event">event</span>
+            <span>Events</span>
+          </a>
+          <a
+            class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold transition-all duration-300 hover:bg-surface dark:hover:bg-stone-900"
+            href="#"
+          >
+            <span class="material-symbols-outlined text-lg" data-icon="person">person</span>
+            <span>Profile</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <div class="flex-1 flex flex-col h-screen relative overflow-hidden">
+      <header class="bg-surface dark:bg-stone-900 flex justify-between items-center w-full px-8 py-4 border-b border-stone-200/50 dark:border-stone-800 z-10">
+        <div class="flex items-center gap-8">
+          <div class="text-xl font-bold uppercase tracking-widest text-[#E2725B] font-['Noto_Serif']">Lucy Tejada Portal</div>
+          <div class="hidden lg:flex items-center gap-2 px-4 py-2 bg-stone-100/50 dark:bg-stone-800 rounded-full border border-stone-200/50">
+            <span class="material-symbols-outlined text-stone-400 text-sm" data-icon="search">search</span>
+            <input class="bg-transparent border-none focus:ring-0 text-sm font-body-md w-48 text-stone-600" placeholder="Quick search..." type="text" />
+          </div>
+        </div>
+        <div class="flex items-center gap-6">
+          <button class="relative text-stone-800 dark:text-stone-100 active:scale-98 transition-transform hover:text-[#E2725B]">
+            <span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+            <span class="absolute top-0 right-0 w-2 h-2 bg-primary rounded-full"></span>
+          </button>
+          <button class="text-stone-800 dark:text-stone-100 active:scale-98 transition-transform hover:text-[#E2725B]">
+            <span class="material-symbols-outlined" data-icon="settings">settings</span>
+          </button>
+          <div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary/20">
+            <img
+              alt="Teacher profile photo"
+              data-alt="Close-up of a professional educator smiling warmly in an art studio environment with soft natural lighting"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrST9wF8HKeVFiTA_HzpRYZSEbb8-Q2G-67hqMJm2zfx6TjmNv7NFimaQE1ilcckKgUDw_2AxMAJKVcwMpPc88sp1gu17f3W3ICl6bPHIo1rZ3nIi9cgn5AWtWsce8H_ntgb1UCeIfn1Be0M5-izjZYPOiwkPXA1t6UjR-LaIbXZ240WyVgL5VGZBqrRNIaPAxRzNRBtYzTMk9sUcKPToosUs8tqoHW3uzEqikTz1WEBrhfBWYrMX-X8O7RAAfEcIWRkH4Ngo2uSk"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 overflow-y-auto p-gutter lg:p-xxl bg-background">
+        <div class="max-w-container-max mx-auto space-y-xl">
+          <header class="flex flex-col md:flex-row md:items-end justify-between gap-md">
+            <div class="space-y-sm">
+              <h2 class="font-headline-xl text-stone-900">Student Directory</h2>
+              <p class="font-body-lg text-stone-500 max-w-lg">Managing the next generation of creators across our cultural programs.</p>
+            </div>
+            <button class="bg-primary text-on-primary font-label-md px-lg py-sm rounded-lg flex items-center gap-2 hover:bg-secondary transition-colors uppercase tracking-widest">
+              <span class="material-symbols-outlined text-sm" data-icon="person_add">person_add</span>
+              Enroll New Student
+            </button>
+          </header>
+
+          <div class="bg-surface-container-low p-md border border-stone-200/30 rounded-xl shadow-sm flex flex-wrap gap-md items-center">
+            <div class="flex-1 min-w-[240px]">
+              <div class="relative">
+                <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                  <span class="material-symbols-outlined text-stone-400" data-icon="filter_list">filter_list</span>
+                </span>
+                <input
+                  class="block w-full pl-10 pr-3 py-2 border-none border-b-2 border-stone-200 bg-transparent focus:border-primary focus:ring-0 sm:text-sm font-label-md uppercase tracking-wider"
+                  placeholder="Search by name or ID"
+                  type="text"
+                />
+              </div>
+            </div>
+            <div class="flex gap-sm">
+              <select class="bg-transparent border-none border-b border-stone-200 text-stone-600 font-label-md py-2 uppercase tracking-tighter focus:ring-0 focus:border-primary">
+                <option>All Programs</option>
+                <option>Fine Arts</option>
+                <option>Classical Music</option>
+                <option>Modern Dance</option>
+                <option>Sculpture</option>
+              </select>
+              <select class="bg-transparent border-none border-b border-stone-200 text-stone-600 font-label-md py-2 uppercase tracking-tighter focus:ring-0 focus:border-primary">
+                <option>All Ages</option>
+                <option>Children (6-12)</option>
+                <option>Youth (13-17)</option>
+                <option>Adults (18+)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-low rounded-xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.02)] border border-stone-100">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-stone-50/50 border-b border-stone-200/50">
+                    <th class="px-lg py-md font-headline-md text-stone-800 text-[18px]">Student Name</th>
+                    <th class="px-lg py-md font-headline-md text-stone-800 text-[18px]">Age</th>
+                    <th class="px-lg py-md font-headline-md text-stone-800 text-[18px]">Program</th>
+                    <th class="px-lg py-md font-headline-md text-stone-800 text-[18px]">Contact Info</th>
+                    <th class="px-lg py-md font-headline-md text-stone-800 text-[18px] text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-stone-100">
+                  <tr class="hover:bg-stone-50 transition-colors group">
+                    <td class="px-lg py-md">
+                      <div class="flex items-center gap-md">
+                        <div class="w-10 h-10 rounded-full bg-stone-200 flex items-center justify-center text-stone-500 overflow-hidden">
+                          <img
+                            alt="Student photo"
+                            data-alt="Portrait of a young student with artistic supplies in a soft-focus studio background"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn1JJOLchDTA6JBEXGyMmVPagNkOi6gQhRf29cKFL0IxJTCVr4ibV1ZJf9lH_6Rj6JNs8_lcSiPDrJhsvantJv2K4gimHPQcrOR7dBWbVJbpZAmdCZBtsrT3FnRI5yhSEvTSi7gzpdffp00Ty6r5ix0yW4Z1ZfZWxV5M_aMQC-fvjF_tH227l5rQWXRd_uZuFe8PSqpBTl7r-4VTA9nWhz1DNXEDE96o8Jy7TB3J9hWP7UYy_w5dQ-gyIqmne2XrhMeDbWOAaXdG4"
+                          />
+                        </div>
+                        <div>
+                          <p class="font-body-md font-semibold text-stone-900">Sebastian Beltrán</p>
+                          <p class="text-xs text-stone-400 font-label-md uppercase tracking-widest">ID: 1092-2023</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-lg py-md text-stone-600 font-body-md">14</td>
+                    <td class="px-lg py-md">
+                      <span class="px-sm py-xs bg-tertiary/10 text-tertiary rounded-full text-[11px] font-bold uppercase tracking-widest">Classical Music</span>
+                    </td>
+                    <td class="px-lg py-md">
+                      <p class="font-body-md text-stone-600">s.beltran@email.com</p>
+                      <p class="text-xs text-stone-400 font-body-md">+57 300 456 7890</p>
+                    </td>
+                    <td class="px-lg py-md text-right">
+                      <button class="text-primary font-label-md uppercase tracking-widest hover:underline hover:text-secondary decoration-2 transition-all">View Profile</button>
+                    </td>
+                  </tr>
+
+                  <tr class="hover:bg-stone-50 transition-colors group">
+                    <td class="px-lg py-md">
+                      <div class="flex items-center gap-md">
+                        <div class="w-10 h-10 rounded-full bg-stone-200 flex items-center justify-center text-stone-500 overflow-hidden">
+                          <img
+                            alt="Student photo"
+                            data-alt="Portrait of a teenage girl holding a paintbrush, soft afternoon light in an art classroom"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4GYFDArAqCrniMaGwYyBGi7HLcsswFxx4ItSDx-ZVBgka_be3YlCuHb2nXRLHrJt9x8WxrC0-ir-L0-7zXehjNLF8SXGCSoVDohLQydJaZCpOhjMMAaaKx59UrRwbGjkXH6DVSgN3WEfkYHIlMl8B-rnppxGC1sAr1BhSq-hGg4osqnRptiVOdybPDViKmWO9F_B-h763j8PcmVTmP-1SU5krGlVZktEkynxGkVe5I-dE3U2DITK6N6gSAYdWk7m3ne9CGdK6XBA"
+                          />
+                        </div>
+                        <div>
+                          <p class="font-body-md font-semibold text-stone-900">Alejandra Moreno</p>
+                          <p class="text-xs text-stone-400 font-label-md uppercase tracking-widest">ID: 1105-2024</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-lg py-md text-stone-600 font-body-md">17</td>
+                    <td class="px-lg py-md">
+                      <span class="px-sm py-xs bg-primary/10 text-primary rounded-full text-[11px] font-bold uppercase tracking-widest">Fine Arts</span>
+                    </td>
+                    <td class="px-lg py-md">
+                      <p class="font-body-md text-stone-600">a.moreno.art@email.com</p>
+                      <p class="text-xs text-stone-400 font-body-md">+57 312 987 6543</p>
+                    </td>
+                    <td class="px-lg py-md text-right">
+                      <button class="text-primary font-label-md uppercase tracking-widest hover:underline hover:text-secondary decoration-2 transition-all">View Profile</button>
+                    </td>
+                  </tr>
+
+                  <tr class="hover:bg-stone-50 transition-colors group">
+                    <td class="px-lg py-md">
+                      <div class="flex items-center gap-md">
+                        <div class="w-10 h-10 rounded-full bg-stone-200 flex items-center justify-center text-stone-500 overflow-hidden">
+                          <img
+                            alt="Student photo"
+                            data-alt="Close-up profile of a young boy focusing intently on a musical instrument, warm indoor studio lighting"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnweqVcXbkxHRpF7ot6ql_nW33v1HpRWMH5N-p__lj6MgvB18LfAd7knvds1DFCJzBuoTD3v7IAHN0LsXImkEZieYA_JAgX6dkSlYuKL4wZLVQmLhDNQA5LVkOWSqeD-6ek3Sl0sddtuylvkSArOxqAWPGyE3et-tfKDthDVAaZr-PnfRkUy9bPLCoZKVXN7F91Hcakx5b-ItEbmrSdzekVkTtswUOHRFUljvENWLuGBJdc_kBvNUdtW1TM5a1Mh8jJphF1lBIrPw"
+                          />
+                        </div>
+                        <div>
+                          <p class="font-body-md font-semibold text-stone-900">Julian Restrepo</p>
+                          <p class="text-xs text-stone-400 font-label-md uppercase tracking-widest">ID: 1088-2023</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-lg py-md text-stone-600 font-body-md">9</td>
+                    <td class="px-lg py-md">
+                      <span class="px-sm py-xs bg-tertiary/10 text-tertiary rounded-full text-[11px] font-bold uppercase tracking-widest">Modern Dance</span>
+                    </td>
+                    <td class="px-lg py-md">
+                      <p class="font-body-md text-stone-600">parent.j.restrepo@email.com</p>
+                      <p class="text-xs text-stone-400 font-body-md">+57 320 111 2233</p>
+                    </td>
+                    <td class="px-lg py-md text-right">
+                      <button class="text-primary font-label-md uppercase tracking-widest hover:underline hover:text-secondary decoration-2 transition-all">View Profile</button>
+                    </td>
+                  </tr>
+
+                  <tr class="hover:bg-stone-50 transition-colors group">
+                    <td class="px-lg py-md">
+                      <div class="flex items-center gap-md">
+                        <div class="w-10 h-10 rounded-full bg-stone-200 flex items-center justify-center text-stone-500 overflow-hidden">
+                          <img
+                            alt="Student photo"
+                            data-alt="A smiling adult woman in an art workshop setting with canvas and vibrant colors in the background"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBozj2B6fiKScR1G6U7Ckofw9W_467IRyWKIe40R-XKW0YcKX4MtsFchSdmlIRuwqmvIx4fB15rzoXDF2igKoNdGB4d9f4ENXBr4h-ghVcyjooJRmUnM3uV1v3GedfVc3WD9ZyApo_kqM7lp-B15b_zblBfLAM_-UtsLV7nqMAWUbFDvEoyKlD0QZPwW1zMhloUW8YT1YO1aSLVO5omH6NQ7f4XMhDpCY-RUnXIIqDDeInHm39WvG91iPwyTxMM13DT3Dz3F3JXtjM"
+                          />
+                        </div>
+                        <div>
+                          <p class="font-body-md font-semibold text-stone-900">Carolina Herrera</p>
+                          <p class="text-xs text-stone-400 font-label-md uppercase tracking-widest">ID: 0954-2022</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-lg py-md text-stone-600 font-body-md">28</td>
+                    <td class="px-lg py-md">
+                      <span class="px-sm py-xs bg-primary/10 text-primary rounded-full text-[11px] font-bold uppercase tracking-widest">Sculpture</span>
+                    </td>
+                    <td class="px-lg py-md">
+                      <p class="font-body-md text-stone-600">c.herrera.studio@email.com</p>
+                      <p class="text-xs text-stone-400 font-body-md">+57 315 555 0101</p>
+                    </td>
+                    <td class="px-lg py-md text-right">
+                      <button class="text-primary font-label-md uppercase tracking-widest hover:underline hover:text-secondary decoration-2 transition-all">View Profile</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="px-lg py-md bg-stone-50/30 border-t border-stone-100 flex items-center justify-between">
+              <span class="font-label-md text-stone-400 uppercase tracking-widest text-[11px]">Showing 4 of 128 students</span>
+              <div class="flex gap-2">
+                <button class="w-8 h-8 flex items-center justify-center border border-stone-200 rounded text-stone-400 hover:text-primary transition-colors">
+                  <span class="material-symbols-outlined text-sm" data-icon="chevron_left">chevron_left</span>
+                </button>
+                <button class="w-8 h-8 flex items-center justify-center border border-primary bg-primary text-on-primary rounded text-[11px] font-bold">1</button>
+                <button class="w-8 h-8 flex items-center justify-center border border-stone-200 rounded text-stone-500 hover:border-primary hover:text-primary transition-colors text-[11px] font-bold">
+                  2
+                </button>
+                <button class="w-8 h-8 flex items-center justify-center border border-stone-200 rounded text-stone-500 hover:border-primary hover:text-primary transition-colors text-[11px] font-bold">
+                  3
+                </button>
+                <button class="w-8 h-8 flex items-center justify-center border border-stone-200 rounded text-stone-400 hover:text-primary transition-colors">
+                  <span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="border-l-4 border-primary pl-lg py-md italic bg-surface-container-low/50 rounded-r-lg">
+            <p class="font-headline-md text-stone-700 leading-relaxed">
+              "El arte no es un espejo para reflejar el mundo, sino un martillo con el que darle forma."
+            </p>
+            <cite class="block mt-2 font-label-md uppercase tracking-widest text-primary not-italic">— Lucy Tejada</cite>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <div class="fixed bottom-gutter right-gutter md:hidden z-50">
+      <button class="w-14 h-14 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center active:scale-95 transition-transform">
+        <span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+      </button>
+    </div>
+  </body>
+</html>

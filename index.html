@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Centro Cultural Lucy Tejada</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;600;800&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#ffdad3",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#ffdad3",
+              error: "#ba1a1a",
+              "surface-bright": "#fbf9f8",
+              "tertiary-fixed": "#d0e4ff",
+              "on-surface-variant": "#56423e",
+              secondary: "#b32a13",
+              "inverse-primary": "#ffb4a5",
+              outline: "#89726d",
+              "surface-container": "#f0eded",
+              "surface-tint": "#9f402d",
+              "on-tertiary-container": "#002e4f",
+              "on-primary-fixed-variant": "#802918",
+              background: "#fbf9f8",
+              "on-error-container": "#93000a",
+              "on-secondary-container": "#5d0800",
+              "tertiary-container": "#7296bf",
+              "on-background": "#1b1c1c",
+              "on-surface": "#1b1c1c",
+              "secondary-container": "#fc5f42",
+              "on-primary-fixed": "#3e0500",
+              "on-error": "#ffffff",
+              surface: "#fbf9f8",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed-dim": "#a5caf5",
+              "surface-dim": "#dcd9d9",
+              "on-secondary-fixed": "#3f0400",
+              "surface-variant": "#e4e2e1",
+              "primary-container": "#e2725b",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-container-high": "#eae8e7",
+              "on-tertiary-fixed-variant": "#22496e",
+              primary: "#9f402d",
+              "secondary-fixed-dim": "#ffb4a5",
+              "on-tertiary-fixed": "#001d35",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e4e2e1",
+              tertiary: "#3c6187",
+              "inverse-surface": "#303030",
+              "inverse-on-surface": "#f3f0f0",
+              "on-primary-container": "#5a0d02",
+              "primary-fixed-dim": "#ffb4a5",
+              "on-secondary-fixed-variant": "#8e1200",
+              "surface-container-low": "#f6f3f2",
+              "outline-variant": "#ddc0ba",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              unit: "4px",
+              gutter: "24px",
+              sm: "8px",
+              lg: "24px",
+              xxl: "80px",
+              xl: "48px",
+              md: "16px",
+              xs: "4px",
+              "container-max": "1280px",
+            },
+            fontFamily: {
+              "headline-xl": ["Noto Serif"],
+              "label-md": ["Manrope"],
+              "headline-md": ["Noto Serif"],
+              "headline-lg": ["Noto Serif"],
+              "body-lg": ["Inter"],
+              "body-md": ["Inter"],
+            },
+            fontSize: {
+              "headline-xl": [
+                "64px",
+                {
+                  lineHeight: "1.1",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "label-md": [
+                "14px",
+                {
+                  lineHeight: "1.2",
+                  letterSpacing: "0.05em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-md": ["28px", { lineHeight: "1.4", fontWeight: "500" }],
+              "headline-lg": ["40px", { lineHeight: "1.3", fontWeight: "600" }],
+              "body-lg": ["20px", { lineHeight: "1.6", fontWeight: "400" }],
+              "body-md": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+      .grainy-surface {
+        background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCUklfAUNWyRkQ9EzefQ6bYI-EhCpnLUTrczJPqROwD_I3iwDg3y43xhHCygKtbfjeXKXOxR_1SLNlT5vFdtxo1ZtuKoKonrB3AzfWzZLA5u8PNhpHbcinI8IDdGH2CKMFUvkDIzFIsrshg9wczeg2IDU-V4n8H38P4ryVHzA164_YdlFzrT2N1-J_3KrgfhU0GkYy8CmmyUxIaqNBS8Fp6Lw_QDlQQBU2zfl5QOSHoJ_ZTDVP2ogsgCztGf2jDb5m97ndR-Vkc3WU);
+      }
+      .scroll-hide::-webkit-scrollbar {
+        display: none;
+      }
+      body {
+        min-height: 100vh;
+      }
+    </style>
+  </head>
+  <body class="bg-background text-on-background grainy-surface scroll-smooth">
+    <!-- TopAppBar (Desktop Adaptation) -->
+    <header
+      class="fixed top-0 w-full z-50 flex justify-between items-center px-12 h-20 bg-stone-50/95 backdrop-blur-sm dark:bg-stone-900/95 border-b border-stone-200 dark:border-stone-800"
+    >
+      <div class="flex items-center gap-12">
+        <h1 class="text-2xl font-serif font-light tracking-widest text-stone-800 dark:text-stone-100 uppercase">
+          LUCY TEJADA
+        </h1>
+        <nav class="hidden md:flex items-center gap-8">
+          <a
+            class="font-label-md text-label-md uppercase tracking-wider text-orange-700 font-bold hover:opacity-70 transition-opacity"
+            href="#"
+            >Inicio</a
+          >
+          <a
+            class="font-label-md text-label-md uppercase tracking-wider text-stone-500 hover:text-orange-700 transition-colors"
+            href="#programas"
+            >Programas</a
+          >
+          <a
+            class="font-label-md text-label-md uppercase tracking-wider text-stone-500 hover:text-orange-700 transition-colors"
+            href="#inscripciones"
+            >Inscripciones</a
+          >
+          <a
+            class="font-label-md text-label-md uppercase tracking-wider text-stone-500 hover:text-orange-700 transition-colors"
+            href="#galeria"
+            >Galería</a
+          >
+          <a
+            class="font-label-md text-label-md uppercase tracking-wider text-stone-500 hover:text-orange-700 transition-colors"
+            href="#contacto"
+            >Contacto</a
+          >
+        </nav>
+      </div>
+      <div class="flex items-center gap-4">
+        <button class="p-2 hover:bg-stone-100 dark:hover:bg-stone-800 rounded-full transition-colors">
+          <span class="material-symbols-outlined text-orange-700 dark:text-orange-400">search</span>
+        </button>
+        <button class="md:hidden">
+          <span class="material-symbols-outlined text-orange-700 dark:text-orange-400">menu</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="pt-20">
+      <!-- Hero Section -->
+      <section class="relative h-[90vh] min-h-[700px] flex flex-col justify-center px-12 lg:px-24 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+          <img
+            class="w-full h-full object-cover"
+            alt="Pintura estilo impresionista de un paisaje colombiano"
+            src="https://lh3.googleusercontent.com/aida/ADBb0ujze-2mV679jC2FOz1QwTrT9tvz8AtZxBZm-ST036baZsMIsx0o1xwUiOgADoI5XSb4llPiMKBEbZCVer-8Jl7FDSlCkVo8RmuJvIuu17ZjGzksrw_nkLjvbNM8vP00_-Pb-0AvKfhw3reLTc2kM61K_BwuCSTdPC500CwhzX84FShy29j5POIa9CSpmE82ikr1SxcE5FbQbeiG8PrCkkgVvvkHNanXPHFCG-rSdlWN-RmWuK4hCtikWtiGgT8lpp2UHC0AJDqk"
+            srcset="https://lh3.googleusercontent.com/aida/ADBb0ujze-2mV679jC2FOz1QwTrT9tvz8AtZxBZm-ST036baZsMIsx0o1xwUiOgADoI5XSb4llPiMKBEbZCVer-8Jl7FDSlCkVo8RmuJvIuu17ZjGzksrw_nkLjvbNM8vP00_-Pb-0AvKfhw3reLTc2kM61K_BwuCSTdPC500CwhzX84FShy29j5POIa9CSpmE82ikr1SxcE5FbQbeiG8PrCkkgVvvkHNanXPHFCG-rSdlWN-RmWuK4hCtikWtiGgT8lpp2UHC0AJDqk=w1200 1200w, https://lh3.googleusercontent.com/aida/ADBb0ujze-2mV679jC2FOz1QwTrT9tvz8AtZxBZm-ST036baZsMIsx0o1xwUiOgADoI5XSb4llPiMKBEbZCVer-8Jl7FDSlCkVo8RmuJvIuu17ZjGzksrw_nkLjvbNM8vP00_-Pb-0AvKfhw3reLTc2kM61K_BwuCSTdPC500CwhzX84FShy29j5POIa9CSpmE82ikr1SxcE5FbQbeiG8PrCkkgVvvkHNanXPHFCG-rSdlWN-RmWuK4hCtikWtiGgT8lpp2UHC0AJDqk=w2400 2400w"
+            sizes="100vw"
+            loading="eager"
+            decoding="async"
+            fetchpriority="high"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-black/20"></div>
+        </div>
+        <div class="relative z-10 max-w-4xl space-y-lg">
+          <h2 class="font-headline-xl text-headline-xl text-white">Centro Cultural<br />Lucy Tejada</h2>
+          <p class="font-body-lg text-body-lg text-white/90 italic max-w-xl">
+            Formación artística y cultural para todos. Un espacio donde el legado de la maestra vive en cada pincelada y movimiento.
+          </p>
+          <div class="pt-md">
+            <button
+              class="bg-primary text-on-primary px-12 py-5 rounded-lg font-label-md text-label-md uppercase tracking-widest hover:brightness-110 transition-all shadow-2xl"
+            >
+              Inscríbete ahora
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section (Two-Column) -->
+      <section class="px-12 lg:px-24 py-xxl max-w-screen-2xl mx-auto grid md:grid-cols-2 gap-24 items-center">
+        <div class="space-y-lg">
+          <div class="flex items-center gap-sm">
+            <div class="h-[2px] w-16 bg-primary"></div>
+            <h3 class="font-headline-lg text-headline-lg text-primary uppercase tracking-widest">Nuestra Herencia</h3>
+          </div>
+          <div class="border-l-4 border-primary pl-10 py-4">
+            <p class="font-headline-md text-headline-md italic text-on-surface-variant">
+              "El arte es la única forma de escapar sin salir de casa."
+            </p>
+          </div>
+          <div class="space-y-md font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            <p>
+              Lucy Tejada fue una artista pionera que capturó la esencia del alma colombiana. Hoy, su legado vive en el corazón de
+              Pereira a través de este centro cultural, convertido en un faro de creatividad para la región.
+            </p>
+            <p>
+              Nuestra misión es democratizar el acceso a la cultura, ofreciendo espacios de formación de alta calidad que fomenten la
+              creatividad y la inclusión social en toda nuestra ciudad, impactando a miles de ciudadanos anualmente.
+            </p>
+          </div>
+        </div>
+        <div class="relative group">
+          <div
+            class="absolute -inset-4 border border-primary/20 translate-x-4 translate-y-4 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform"
+          ></div>
+          <img
+            alt="Artistic Focal Point"
+            class="relative w-full aspect-[4/5] object-cover rounded shadow-2xl"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnpc4w-nrlcrfVpe2HJgivDvdgU5Y063nvRFfCWeHN6k4y63lafp3NurpLn-q7sQM5SXFpcJz4GGuvCGpiyr7qj58qPtx-6Cjm1_tSY7mVZTgEqmRbnPKKVsV8hei7LAPSlh2JMjfEw6XljNFeFGFcJ5RFqD5DGX17yh0W3e8ZVVKltmS7WzFMrVjqZgvnq-3ZOlLRVZI_5usWTErEjxIQvONFyUny27Tg8MAOFaXSkeAXPreK0qIApnZ6Er3tQdgXkEdjXy3a6Dg"
+          />
+        </div>
+      </section>
+
+      <!-- Programs Section (4-Column Grid) -->
+      <section class="bg-surface-container py-xxl px-12 lg:px-24" id="programas">
+        <div class="max-w-screen-2xl mx-auto">
+          <h3 class="font-headline-lg text-headline-lg text-on-surface text-center mb-24 uppercase tracking-widest">
+            Programas de Formación
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-lg">
+            <!-- Program Card 1 -->
+            <div class="group bg-[#FFFDD0] rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-black/5 flex flex-col">
+              <div class="overflow-hidden">
+                <img
+                  alt="Danza"
+                  class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBu9tKI2UygWo2As4uBtxEE5HxZuF1nIWoWxEakZQUNP8PRxzOeLWHiS98dc9VXLkN2iR-txrUraDgAFas2aZgXkaJKtObLBGVWGmNf4bZURKyCY0S9jvHkE3kUQi-_zX0AYa09Nrdd1cMqJHR-zXC8hQAMPpzqvIcgc9V7rTXHSyI-hgO0GanackuOIH3u1MIwQVrgwYeqemSz-tp2tMueJEk0oVy1GnSLREtgg5phcApfk_bLLbXO5RGNDTi0u-CbkorA4IN_RBU"
+                />
+              </div>
+              <div class="p-lg space-y-md flex-grow flex flex-col justify-between">
+                <div>
+                  <div class="flex justify-between items-center mb-xs">
+                    <h4 class="font-headline-md text-headline-md text-on-surface">Danza</h4>
+                    <span class="bg-tertiary/10 text-tertiary px-sm py-xs rounded-full text-xs font-bold">6+ Años</span>
+                  </div>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Explora ritmos folclóricos y danza contemporánea con maestros certificados.
+                  </p>
+                </div>
+                <button class="text-primary font-bold uppercase tracking-wider text-sm flex items-center gap-2 group-hover:gap-4 transition-all">
+                  Ver más <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Program Card 2 -->
+            <div class="group bg-[#FFFDD0] rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-black/5 flex flex-col">
+              <div class="overflow-hidden">
+                <img
+                  alt="Teatro"
+                  class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtkmFL0N0m1STS90qvxabevp3abDXCn07FWwkuRZqZT0xIzhkzCqRMHzze9GT-yrtkJXlhruoZWNFppzNyyGENQJEJCh6tQoMYnNuJd8MGFuAEJan3kK8ZC1iO-vnUD4qk6J27mL9CBBicIW-wxlbpaNb2PmpM2kkd7LOnQzzGOTjeVJwaoqcDZgJ9pcchYcoF9NhcV9same8A2dYdJEXgY_DlorZgvvLhN24v0Gmf2SZHdMgmD7SMLgzQnygyfReeD4XUPE76Kr4"
+                />
+              </div>
+              <div class="p-lg space-y-md flex-grow flex flex-col justify-between">
+                <div>
+                  <div class="flex justify-between items-center mb-xs">
+                    <h4 class="font-headline-md text-headline-md text-on-surface">Teatro</h4>
+                    <span class="bg-tertiary/10 text-tertiary px-sm py-xs rounded-full text-xs font-bold">8+ Años</span>
+                  </div>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Desarrolla habilidades de expresión corporal, voz y actuación escénica profesional.
+                  </p>
+                </div>
+                <button class="text-primary font-bold uppercase tracking-wider text-sm flex items-center gap-2 group-hover:gap-4 transition-all">
+                  Ver más <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Program Card 3 -->
+            <div class="group bg-[#FFFDD0] rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-black/5 flex flex-col">
+              <div class="overflow-hidden">
+                <img
+                  alt="Artes Visuales"
+                  class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnpc4w-nrlcrfVpe2HJgivDvdgU5Y063nvRFfCWeHN6k4y63lafp3NurpLn-q7sQM5SXFpcJz4GGuvCGpiyr7qj58qPtx-6Cjm1_tSY7mVZTgEqmRbnPKKVsV8hei7LAPSlh2JMjfEw6XljNFeFGFcJ5RFqD5DGX17yh0W3e8ZVVKltmS7WzFMrVjqZgvnq-3ZOlLRVZI_5usWTErEjxIQvONFyUny27Tg8MAOFaXSkeAXPreK0qIApnZ6Er3tQdgXkEdjXy3a6Dg"
+                />
+              </div>
+              <div class="p-lg space-y-md flex-grow flex flex-col justify-between">
+                <div>
+                  <div class="flex justify-between items-center mb-xs">
+                    <h4 class="font-headline-md text-headline-md text-on-surface">Artes Visuales</h4>
+                    <span class="bg-tertiary/10 text-tertiary px-sm py-xs rounded-full text-xs font-bold">7+ Años</span>
+                  </div>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Pintura, escultura y dibujo inspirados en las técnicas de la maestra Lucy Tejada.
+                  </p>
+                </div>
+                <button class="text-primary font-bold uppercase tracking-wider text-sm flex items-center gap-2 group-hover:gap-4 transition-all">
+                  Ver más <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Program Card 4 -->
+            <div class="group bg-[#FFFDD0] rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-black/5 flex flex-col">
+              <div class="overflow-hidden">
+                <img
+                  alt="Música"
+                  class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1EVD0EIIID85hCUsOEnf9G-i1OpGcdaAZR2I_Kd_OEM0z1-E861HwnBtNDRLV3vfQTEMlBkA7sFUrQbDCbIcv57Ulr1NxCigcEcpcglhOeB9XWL1ktBST-wBpvgMni7APVT67J0Z_3IZfkjwMdws1oV_d0F6izanTu7b_QvXo1kOVv0zg6RchpMt8qPI1qNepofZcQFzBCTtNcG3buCXlx9s8iLJOsAZQpOaHSarTA4nqKn72WWub3xTYK-Ftg3BAjpZhOuv2Fl0"
+                />
+              </div>
+              <div class="p-lg space-y-md flex-grow flex flex-col justify-between">
+                <div>
+                  <div class="flex justify-between items-center mb-xs">
+                    <h4 class="font-headline-md text-headline-md text-on-surface">Música</h4>
+                    <span class="bg-tertiary/10 text-tertiary px-sm py-xs rounded-full text-xs font-bold">6+ Años</span>
+                  </div>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Iniciación musical, coros e instrumentos clásicos y populares para todos.
+                  </p>
+                </div>
+                <button class="text-primary font-bold uppercase tracking-wider text-sm flex items-center gap-2 group-hover:gap-4 transition-all">
+                  Ver más <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features (5-Column Layout) -->
+      <section class="py-xxl px-12 lg:px-24 bg-white/50 border-y border-stone-100">
+        <div class="max-w-screen-xl mx-auto grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12 text-center">
+          <div class="space-y-md">
+            <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1">volunteer_activism</span>
+            </div>
+            <p class="font-label-md text-label-md text-on-surface uppercase tracking-widest font-bold">Formación gratuita</p>
+          </div>
+          <div class="space-y-md">
+            <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1">groups</span>
+            </div>
+            <p class="font-label-md text-label-md text-on-surface uppercase tracking-widest font-bold">Todas las edades</p>
+          </div>
+          <div class="space-y-md">
+            <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1">diversity_1</span>
+            </div>
+            <p class="font-label-md text-label-md text-on-surface uppercase tracking-widest font-bold">Inclusivo</p>
+          </div>
+          <div class="space-y-md">
+            <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1">distance</span>
+            </div>
+            <p class="font-label-md text-label-md text-on-surface uppercase tracking-widest font-bold">Presencia Local</p>
+          </div>
+          <div class="space-y-md col-span-2 lg:col-span-1">
+            <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1">workspace_premium</span>
+            </div>
+            <p class="font-label-md text-label-md text-on-surface uppercase tracking-widest font-bold">Maestros Certificados</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Enrollment Section (Two-Column) -->
+      <section class="px-12 lg:px-24 py-xxl bg-primary text-on-primary" id="inscripciones">
+        <div class="max-w-screen-2xl mx-auto grid md:grid-cols-2 gap-24 items-center">
+          <div class="space-y-xl">
+            <h3 class="font-headline-lg text-headline-lg mb-xl">Proceso de Inscripción</h3>
+            <div class="space-y-lg">
+              <div class="flex gap-md items-start p-6 rounded-xl hover:bg-white/5 transition-colors group">
+                <div
+                  class="w-12 h-12 rounded-full border-2 border-on-primary flex items-center justify-center shrink-0 font-bold text-xl group-hover:bg-on-primary group-hover:text-primary transition-colors"
+                >
+                  1
+                </div>
+                <div class="pt-1">
+                  <h4 class="font-headline-md text-headline-md">Formulario online</h4>
+                  <p class="font-body-md opacity-80 max-w-md">
+                    Completa tus datos en nuestro portal digital durante las fechas oficiales de convocatoria.
+                  </p>
+                </div>
+              </div>
+              <div class="flex gap-md items-start p-6 rounded-xl hover:bg-white/5 transition-colors group">
+                <div
+                  class="w-12 h-12 rounded-full border-2 border-on-primary flex items-center justify-center shrink-0 font-bold text-xl group-hover:bg-on-primary group-hover:text-primary transition-colors"
+                >
+                  2
+                </div>
+                <div class="pt-1">
+                  <h4 class="font-headline-md text-headline-md">Registro presencial</h4>
+                  <p class="font-body-md opacity-80 max-w-md">
+                    Acércate a nuestras oficinas en Pereira para validar tus documentos y formalizar el cupo.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-lg bg-white/10 p-12 rounded-2xl border border-white/20">
+            <div class="space-y-md">
+              <h5 class="text-2xl font-serif">Convocatorias 2024</h5>
+              <p class="text-white/70">Las fechas de inscripción se habilitan dos veces al año. Asegúrate de tener tus documentos listos.</p>
+            </div>
+            <div class="bg-white/10 p-6 rounded-lg border-l-4 border-white">
+              <p class="font-label-md text-label-md italic uppercase tracking-wider">Próxima apertura: Enero 15, 2024</p>
+            </div>
+            <button
+              class="w-full bg-white text-primary py-5 rounded-lg font-label-md text-label-md uppercase tracking-widest font-bold shadow-xl hover:bg-stone-50 transition-colors"
+            >
+              Empezar Inscripción
+            </button>
+            <p class="text-center text-sm opacity-60">* Sujeto a disponibilidad de cupos por modalidad.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Facilities (Grid/Flex Layout) -->
+      <section class="py-xxl px-12 lg:px-24 max-w-screen-2xl mx-auto">
+        <div class="flex justify-between items-end mb-xl border-b border-primary/20 pb-md">
+          <h3 class="font-headline-lg text-headline-lg text-on-surface uppercase tracking-widest">Nuestros Espacios</h3>
+          <div class="hidden md:flex gap-4 mb-2">
+            <button class="w-12 h-12 rounded-full border border-stone-200 flex items-center justify-center hover:bg-stone-100 transition-colors">
+              <span class="material-symbols-outlined">chevron_left</span>
+            </button>
+            <button class="w-12 h-12 rounded-full border border-stone-200 flex items-center justify-center hover:bg-stone-100 transition-colors">
+              <span class="material-symbols-outlined">chevron_right</span>
+            </button>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+          <div class="group space-y-md">
+            <div class="overflow-hidden rounded-xl">
+              <img
+                alt="Gran Teatro"
+                class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCnrATUBE5ZR23B5HR7ziW8V1AyEqvnwZPxw_norIg6CeG_0-UHdxTzbmdISIEi8uTVNDNoabgx6p_wzSh2t8Fnnigk4KoHdEOQIN7SjB5cPiht7M9NNHDEEDx3Kpm_oilg0GHi28vDL1dRhC0VPzskPg9sigqGhD2cL_vKD2yHYW5Tpn4toHiLvy-XPKSFsy_4i_GBBxX8vjGfO2glDWvPX21hifXq8CElyjOxUgNP22Hs5POXbsXsZevOcSqMNZR2Kxbbbn0nKs"
+              />
+            </div>
+            <h5 class="font-headline-md text-headline-md text-center">Gran Teatro Santiago Londoño</h5>
+          </div>
+          <div class="group space-y-md">
+            <div class="overflow-hidden rounded-xl">
+              <img
+                alt="Biblioteca"
+                class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3i02sjbx7WQKLusDLV3l2jmDuh9LdDFEs2rBoMzh1j2l9Ekkzu-e1p1RlSIp2rUTVQ7-ZQBcWaX368NP7sVVErNpE4mu50nH7ZEMA0faFO_iyaDx9PbvFk78_Sas_SguhAkQp-uOoivXpOwQHjajq4nFGZtnAR4czNxgyLshA6lFnBVubA5zjFW27u3KxPFOAv0P-W9AVhUqQGtNhNVAKJ11krrQJ8nmp5vC-UsvgymBNyJVjrKd3wTedDNIYefyRBHfZQNqsc6g"
+              />
+            </div>
+            <h5 class="font-headline-md text-headline-md text-center">Biblioteca Pública Municipal</h5>
+          </div>
+          <div class="group space-y-md">
+            <div class="overflow-hidden rounded-xl">
+              <img
+                alt="Salas de Exposición"
+                class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6CSfoGgbvWrJq3g3XyNuHeuu0nQEQCTtyupd3nEHpvxcanslFHP-Zi9YhjNfAZollk4z804_tIFUbsRgW_2iu0jCYS0otYjATL6Mt3BZIdhO979jNhGI4RLLvRgOXRMogLyysYDsFRZZMGjT10ZXgB9Oc6mBtqrdyp_IrF5f9nYvFr3sbKb9ox8TvLRjJWAVtmiOYKGsPusRHfkls3HV-3elGw88QR42EAUowGSv8F4-KZSMlXKpQkt9FC0mpnfdlKDQi2ABgDw4"
+              />
+            </div>
+            <h5 class="font-headline-md text-headline-md text-center">Salas de Exposición y Galerías</h5>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery (Balanced Grid) -->
+      <section class="bg-stone-900 py-xxl px-12 lg:px-24 text-white overflow-hidden" id="galeria">
+        <div class="max-w-screen-2xl mx-auto">
+          <h3 class="font-headline-lg text-headline-lg text-center mb-24 uppercase tracking-widest">El Arte en Acción</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="space-y-6">
+              <div class="overflow-hidden rounded shadow-lg h-[400px]">
+                <img
+                  alt="Painting workshop"
+                  class="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIzOx3X5eXWVEuVu4_ccZ3gfs_mPsS9uUoufPRfOZJqmpCMSDFL6mthI_ZilIVkCy0TmLrHj61H2l1iplM7fQs4eCoS7O69ZnaVQbYv5AXj-3YoC_n_t-Qq_nLg0S86CERIBzAETDb9p6NDCaQulyXVT_G16ET_cwyWFy8OHa6Qtq0UefTHOtuq4JcoDrZn1wqBwO-kM3WlMjfjWzbZEcGGkbg6xiCY_mr30rLiiEAL6ZBq6gAFXTDYYHgzx57I_acSljXB0MV2gg"
+                />
+              </div>
+            </div>
+            <div class="space-y-6 lg:pt-12">
+              <div class="overflow-hidden rounded shadow-lg h-[400px]">
+                <img
+                  alt="Dance performance"
+                  class="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNO82fbG8tRn0ZTEpVtBHNjeHZtkSlqTGYH_cax8IgRJGSbYMoV6pNNyZtMqyiZYGYC7utVThfKWZX7JzHOBVq2GQfkWzmZJNbkQAucGygmYEehgdKw5j5g8Y_0nHuIlM8K0kf4kRgZR_feIBlCE7pDrTqKqmRtg1NtjLYLyDQ4mmOs-If8L5B7j2F950p0oc-eS1jQA83rlhkGimKAO-h2RPZ4G5bM6Tf6A_d4C342TDgfgqiDo_K_dehkDDNK999cYM2nWAe1_0"
+                />
+              </div>
+            </div>
+            <div class="space-y-6">
+              <div class="overflow-hidden rounded shadow-lg h-[400px]">
+                <img
+                  alt="Music student"
+                  class="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAvolQwOn_5yxM79Y2nGk_jShgjq0i9abucsG-c6DqHBuRh_eWf-EQ--DTvVX4ls7E3ycF_yuSvnYXHhR8AsXW-vJ9LROguhoYRZBsu5QGlor98JP3H_i8_WHQYljKkBwZ-P-fo36eBp7doKALo4mwj6D1mjgvljrdfbED2xqJqPLqYaMjpKObJXckmGD3yw7D_6cuNc3NcTpAPddS7DsEpESOXwWFwvgRdeBM0rkQg_kA-N_2s2ecrItpbK3x0e-gj467aD2cejE"
+                />
+              </div>
+            </div>
+            <div class="space-y-6 lg:pt-12">
+              <div class="overflow-hidden rounded shadow-lg h-[400px]">
+                <img
+                  alt="Theatre play"
+                  class="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzsZbAXHbs8GW_FPuhboWtsRFYgAGNvMR5hvkBDldqCvrDx8AoOoRwWnOAKyxMzzi1Nf7jwsx9SXNcujsaUefLr5h7zoFdvQ7UrIsdU03_tWJrsp0SMgQYg1q_KhfEu2M6xOYAw-NbpXDhNPNFHrcXDA-V3WBI2Kg6Qfqq-RxQvUxyHEsP-Ciq0rT-QsOVOPg4Q9u0h18ir6bnJ9ECJl07f9mI0iW26T40FQJR7Al7piyS8VwVp0UCCcmHhWePWu3FCyxgbaq7klo"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact (Desktop) -->
+      <section class="px-12 lg:px-24 py-xxl max-w-screen-2xl mx-auto grid lg:grid-cols-2 gap-24 items-center" id="contacto">
+        <div class="space-y-xl">
+          <h3 class="font-headline-lg text-headline-lg text-primary uppercase tracking-widest">Contacto</h3>
+          <div class="space-y-lg">
+            <div class="flex items-center gap-6">
+              <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary">location_on</span>
+              </div>
+              <div>
+                <p class="font-label-md uppercase text-xs text-stone-500 tracking-widest">Ubicación</p>
+                <p class="font-body-md text-body-md">Carrera 12 con Calle 17, Pereira, Colombia</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-6">
+              <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary">call</span>
+              </div>
+              <div>
+                <p class="font-label-md uppercase text-xs text-stone-500 tracking-widest">Teléfono</p>
+                <p class="font-body-md text-body-md">+57 (6) 324 8170</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-6">
+              <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary">mail</span>
+              </div>
+              <div>
+                <p class="font-label-md uppercase text-xs text-stone-500 tracking-widest">Email</p>
+                <p class="font-body-md text-body-md">contacto@pereira.gov.co</p>
+              </div>
+            </div>
+          </div>
+          <div class="pt-6">
+            <button class="border-2 border-primary text-primary px-10 py-4 rounded-lg font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
+              Enviar un mensaje
+            </button>
+          </div>
+        </div>
+
+        <!-- Map (Desktop) -->
+        <div class="w-full h-[500px] bg-stone-100 rounded-3xl overflow-hidden relative border border-stone-200 shadow-2xl group">
+          <img
+            alt="Pereira Map"
+            class="w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7ytItsBLKCQn8BfZv7xHLNxqpSZ3kme__OrwOcvBvOb0kI2egYX-a8ZVNJZeoM_5MgXdttx7TCWtJA9-Zbv6WpsVk3q9YbMuob5ioR5gYSm1rFaBQo2Sf1XDoOGHfyPfChAhD4WUsd7pP_eyxIWqEgZ27RYtFEt85JFTeRMATBZs2JhAZ5pGC0aOUzUmbv68mP5NQme5FoICX5TDJgbyQx4AyYbOEbjZCE1Pkkh8n1AmTlWIPKdKxRdm9xTZOEQ8CABAyjUYAI68"
+          />
+          <div class="absolute inset-0 bg-black/5 flex items-center justify-center">
+            <button class="bg-white px-8 py-4 rounded-full shadow-2xl text-primary font-bold flex items-center gap-2 hover:scale-105 transition-transform">
+              <span class="material-symbols-outlined">map</span> Ver en Google Maps
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (Standard) -->
+    <footer class="w-full py-16 px-12 lg:px-24 flex flex-col items-center gap-10 bg-stone-100 dark:bg-stone-950 border-t border-stone-200 dark:border-stone-800">
+      <div class="w-full max-w-screen-2xl flex flex-col md:flex-row justify-between items-center gap-12">
+        <div class="space-y-4 text-center md:text-left">
+          <h1 class="text-3xl font-serif font-light tracking-widest text-stone-800 dark:text-stone-100 uppercase">LUCY TEJADA</h1>
+          <p class="font-headline-md text-stone-500 italic">Llevamos el arte a otro nivel</p>
+        </div>
+        <div class="flex gap-lg">
+          <a
+            class="w-12 h-12 rounded-full bg-orange-700/10 flex items-center justify-center text-orange-700 hover:bg-orange-700 hover:text-white transition-all"
+            href="#"
+          >
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">social_leaderboard</span>
+          </a>
+          <a
+            class="w-12 h-12 rounded-full bg-orange-700/10 flex items-center justify-center text-orange-700 hover:bg-orange-700 hover:text-white transition-all"
+            href="#"
+          >
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">photo_camera</span>
+          </a>
+          <a
+            class="w-12 h-12 rounded-full bg-orange-700/10 flex items-center justify-center text-orange-700 hover:bg-orange-700 hover:text-white transition-all"
+            href="#"
+          >
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">movie</span>
+          </a>
+        </div>
+      </div>
+      <div
+        class="w-full max-w-screen-2xl pt-12 border-t border-stone-200 dark:border-stone-800 flex flex-col md:flex-row justify-between items-center gap-6"
+      >
+        <div class="flex flex-wrap justify-center gap-8">
+          <a class="font-sans text-xs tracking-widest uppercase text-stone-500 hover:text-orange-700 transition-colors" href="#">Privacidad</a>
+          <a class="font-sans text-xs tracking-widest uppercase text-stone-500 hover:text-orange-700 transition-colors" href="#">Términos</a>
+          <a class="font-sans text-xs tracking-widest uppercase text-stone-500 hover:text-orange-700 transition-colors" href="#">Cultura Pereira</a>
+        </div>
+        <div class="text-stone-400 text-center font-sans text-xs tracking-widest uppercase">© 2024 Centro Cultural Lucy Tejada. Pereira, Colombia.</div>
+      </div>
+    </footer>
+  </body>
+</html>

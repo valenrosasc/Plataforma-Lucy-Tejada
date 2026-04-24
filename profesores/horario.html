@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Lucy Tejada Portal | Schedule</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+              "tertiary": "#3c6187",
+              "secondary-fixed": "#ffdad3",
+              "primary-fixed": "#ffdad3",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#ffb4a5",
+              "on-tertiary-fixed-variant": "#22496e",
+              "on-background": "#1b1c1c",
+              "tertiary-fixed": "#d0e4ff",
+              "primary-fixed-dim": "#ffb4a5",
+              "primary": "#9f402d",
+              "outline-variant": "#ddc0ba",
+              "on-surface-variant": "#56423e",
+              "surface-tint": "#9f402d",
+              "surface": "#fbf9f8",
+              "on-tertiary": "#ffffff",
+              "tertiary-container": "#7296bf",
+              "surface-container-high": "#eae8e7",
+              "on-primary-container": "#5a0d02",
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "surface-container-low": "#f6f3f2",
+              "on-primary-fixed-variant": "#802918",
+              "on-error-container": "#93000a",
+              "surface-container-highest": "#e4e2e1",
+              "secondary-container": "#fc5f42",
+              "on-surface": "#1b1c1c",
+              "on-secondary-container": "#5d0800",
+              "inverse-on-surface": "#f3f0f0",
+              "inverse-surface": "#303030",
+              "tertiary-fixed-dim": "#a5caf5",
+              "on-tertiary-container": "#002e4f",
+              "on-secondary-fixed": "#3f0400",
+              "on-primary": "#ffffff",
+              "outline": "#89726d",
+              "on-secondary-fixed-variant": "#8e1200",
+              "on-primary-fixed": "#3e0500",
+              "on-tertiary-fixed": "#001d35",
+              "surface-bright": "#fbf9f8",
+              "secondary": "#b32a13",
+              "on-error": "#ffffff",
+              "secondary-fixed-dim": "#ffb4a5",
+              "surface-variant": "#e4e2e1",
+              "surface-dim": "#dcd9d9",
+              "surface-container": "#f0eded",
+              "primary-container": "#e2725b",
+              "background": "#fbf9f8",
+              "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.125rem",
+              "lg": "0.25rem",
+              "xl": "0.5rem",
+              "full": "0.75rem"
+            },
+            "spacing": {
+              "xs": "4px",
+              "gutter": "24px",
+              "md": "16px",
+              "sm": "8px",
+              "unit": "4px",
+              "xxl": "80px",
+              "lg": "24px",
+              "xl": "48px",
+              "container-max": "1280px"
+            },
+            "fontFamily": {
+              "headline-xl": ["Noto Serif"],
+              "label-md": ["Manrope"],
+              "body-md": ["Inter"],
+              "body-lg": ["Inter"],
+              "headline-md": ["Noto Serif"],
+              "headline-lg": ["Noto Serif"]
+            },
+            "fontSize": {
+              "headline-xl": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+              "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+              "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+              "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+              "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }],
+              "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }]
+            }
+          }
+        }
+      };
+    </script>
+    <style>
+      body {
+        background-color: #fbf9f8;
+        color: #1b1c1c;
+        overflow-x: hidden;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .calendar-grid {
+        display: grid;
+        grid-template-columns: 80px repeat(5, 1fr);
+      }
+      .grain-overlay {
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        opacity: 0.03;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body class="font-body-md bg-surface">
+    <div class="grain-overlay fixed inset-0 z-50"></div>
+    <div class="flex min-h-screen">
+      <!-- SideNavBar -->
+      <aside class="hidden md:flex flex-col h-screen w-64 border-r border-stone-200/50 bg-surface-container-low shadow-[10px_0_30px_-15px_rgba(0,0,0,0.05)] sticky top-0 py-10">
+        <div class="px-8 mb-12">
+          <h1 class="font-headline-md italic text-stone-900">Cultural Center</h1>
+          <p class="font-label-md uppercase tracking-[0.15em] text-[11px] font-bold text-[#E2725B] mt-1">Educator Portal</p>
+        </div>
+        <nav class="flex-1 space-y-1">
+          <a class="text-stone-500 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="index.html">
+            <span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+            Dashboard
+          </a>
+          <a class="text-stone-500 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="clases.html">
+            <span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+            My Classes
+          </a>
+          <a class="text-stone-500 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="estudiantes.html">
+            <span class="material-symbols-outlined" data-icon="group">group</span>
+            Students
+          </a>
+          <a class="text-stone-500 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+            <span class="material-symbols-outlined" data-icon="how_to_reg">how_to_reg</span>
+            Attendance
+          </a>
+          <a class="text-[#E2725B] border-l-2 border-[#E2725B] bg-surface-container-high/50 pl-4 py-3 flex items-center gap-3 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="horario.html">
+            <span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+            Schedule
+          </a>
+          <a class="text-stone-500 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+            <span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+            Evaluations
+          </a>
+          <a class="text-stone-500 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+            <span class="material-symbols-outlined" data-icon="article">article</span>
+            Content
+          </a>
+          <a class="text-stone-500 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+            <span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+            Messages
+          </a>
+          <a class="text-stone-500 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+            <span class="material-symbols-outlined" data-icon="event">event</span>
+            Events
+          </a>
+          <a class="text-stone-500 hover:text-[#4D7198] pl-4 py-3 flex items-center gap-3 transition-all duration-300 font-label-md uppercase tracking-[0.15em] text-[11px] font-bold" href="#">
+            <span class="material-symbols-outlined" data-icon="person">person</span>
+            Profile
+          </a>
+        </nav>
+        <div class="px-8 mt-auto flex items-center gap-4">
+          <div class="w-10 h-10 rounded-full overflow-hidden bg-stone-200">
+            <img
+              alt="Teacher profile"
+              class="w-full h-full object-cover"
+              data-alt="Close-up portrait of a professional woman with a warm smile, soft natural lighting in a contemporary creative studio setting"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3AciKbQ9Ok_GIMMPnxICFHwOb6TG2fbXdOGv3tu8uYCJn_8fm-zDxHdgnAtN3pVGx0f538Xlrw9w-OhcCRk1-KX-RMyw0xUA__FhvU2AlqmTizxSjDdTpFFrrDgYF5oOvcevVhLobtSTVczRmQ0v4debNYrmz0F_1N9Lqxvbo25839mbB1i94VFbUCe9_IFda31CA9RStLsaLSAoY1ZBS9rPalKEN4Ladq9TF-ipHy8HxD9s3V-sq0LlybvbG8NuM5YkCCZqn-CA"
+            />
+          </div>
+          <div>
+            <p class="font-label-md text-[12px]">Lucía Tejada</p>
+            <p class="font-body-md text-[10px] text-stone-500">Master Instructor</p>
+          </div>
+        </div>
+      </aside>
+
+      <main class="flex-1 flex flex-col">
+        <!-- TopAppBar -->
+        <header class="flex justify-between items-center w-full px-8 py-4 bg-surface border-b border-stone-200/50 sticky top-0 z-40">
+          <div class="flex items-center gap-6">
+            <span class="font-['Noto_Serif'] text-xl font-bold uppercase tracking-widest text-[#E2725B]">Lucy Tejada Portal</span>
+            <div class="relative hidden sm:block">
+              <span
+                class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-stone-400 text-sm"
+                data-icon="search"
+                >search</span
+              >
+              <input
+                class="pl-10 pr-4 py-1.5 bg-transparent border-b border-stone-300 focus:border-[#E2725B] focus:outline-none font-body-md text-sm w-64 transition-colors"
+                placeholder="Find student or class..."
+                type="text"
+              />
+            </div>
+          </div>
+          <div class="flex items-center gap-4">
+            <button class="text-stone-500 hover:text-[#E2725B] transition-colors">
+              <span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+            </button>
+            <button class="text-stone-500 hover:text-[#E2725B] transition-colors">
+              <span class="material-symbols-outlined" data-icon="settings">settings</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Content Canvas -->
+        <div class="p-gutter lg:p-xl max-w-container-max mx-auto w-full">
+          <header class="mb-xl flex flex-col md:flex-row justify-between items-end gap-6">
+            <div class="max-w-2xl">
+              <div class="flex items-center gap-3 text-tertiary mb-2">
+                <span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+                <p class="font-label-md uppercase tracking-widest text-xs">Academic Week 14 • October 2024</p>
+              </div>
+              <h2 class="font-headline-xl text-stone-900">Weekly Teaching Schedule</h2>
+            </div>
+            <button
+              class="bg-primary text-on-primary px-8 py-4 font-label-md uppercase tracking-widest text-xs flex items-center gap-2 hover:bg-[#802918] transition-colors active:scale-98"
+            >
+              <span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+              Add Session
+            </button>
+          </header>
+
+          <!-- Featured Quote -->
+          <div class="mb-xl border-l-4 border-primary pl-6 py-2">
+            <p class="font-headline-md italic text-stone-600 leading-relaxed max-w-4xl">
+              "Art is the only way to run away without leaving home. Every line drawn is a step toward a new understanding of our heritage."
+            </p>
+            <p class="font-label-md uppercase tracking-widest text-[10px] mt-2 text-stone-400">— Notes from the Studio, 1968</p>
+          </div>
+
+          <!-- Weekly Calendar -->
+          <div class="bg-surface-container-lowest border border-stone-200/50 overflow-hidden">
+            <!-- Calendar Header -->
+            <div class="calendar-grid border-b border-stone-200/50 bg-surface-container-low/50">
+              <div class="p-4 flex items-center justify-center border-r border-stone-200/50">
+                <span class="material-symbols-outlined text-stone-400" data-icon="schedule">schedule</span>
+              </div>
+              <div class="p-6 text-center border-r border-stone-200/50">
+                <p class="font-label-md text-xs uppercase tracking-widest text-stone-500">Mon</p>
+                <p class="font-headline-md text-stone-900 mt-1">21</p>
+              </div>
+              <div class="p-6 text-center border-r border-stone-200/50">
+                <p class="font-label-md text-xs uppercase tracking-widest text-stone-500">Tue</p>
+                <p class="font-headline-md text-stone-900 mt-1">22</p>
+              </div>
+              <div class="p-6 text-center border-r border-stone-200/50">
+                <p class="font-label-md text-xs uppercase tracking-widest text-stone-500">Wed</p>
+                <p class="font-headline-md text-stone-900 mt-1">23</p>
+              </div>
+              <div class="p-6 text-center border-r border-stone-200/50">
+                <p class="font-label-md text-xs uppercase tracking-widest text-stone-500">Thu</p>
+                <p class="font-headline-md text-stone-900 mt-1">24</p>
+              </div>
+              <div class="p-6 text-center">
+                <p class="font-label-md text-xs uppercase tracking-widest text-stone-500">Fri</p>
+                <p class="font-headline-md text-stone-900 mt-1">25</p>
+              </div>
+            </div>
+
+            <!-- Calendar Body -->
+            <div class="relative min-h-[800px]">
+              <!-- Horizontal Time Lines -->
+              <div class="absolute inset-0">
+                <div class="h-20 border-b border-stone-200/30 flex items-start p-3"><span class="font-label-md text-[10px] text-stone-400">08:00</span></div>
+                <div class="h-20 border-b border-stone-200/30 flex items-start p-3"><span class="font-label-md text-[10px] text-stone-400">09:00</span></div>
+                <div class="h-20 border-b border-stone-200/30 flex items-start p-3"><span class="font-label-md text-[10px] text-stone-400">10:00</span></div>
+                <div class="h-20 border-b border-stone-200/30 flex items-start p-3"><span class="font-label-md text-[10px] text-stone-400">11:00</span></div>
+                <div class="h-20 border-b border-stone-200/30 flex items-start p-3"><span class="font-label-md text-[10px] text-stone-400">12:00</span></div>
+                <div class="h-20 border-b border-stone-200/30 flex items-start p-3"><span class="font-label-md text-[10px] text-stone-400">13:00</span></div>
+                <div class="h-20 border-b border-stone-200/30 flex items-start p-3"><span class="font-label-md text-[10px] text-stone-400">14:00</span></div>
+                <div class="h-20 border-b border-stone-200/30 flex items-start p-3"><span class="font-label-md text-[10px] text-stone-400">15:00</span></div>
+                <div class="h-20 border-b border-stone-200/30 flex items-start p-3"><span class="font-label-md text-[10px] text-stone-400">16:00</span></div>
+                <div class="h-20 border-b border-stone-200/30 flex items-start p-3"><span class="font-label-md text-[10px] text-stone-400">17:00</span></div>
+              </div>
+
+              <!-- Calendar Columns Overlay -->
+              <div class="calendar-grid relative h-full">
+                <!-- Sidebar space -->
+                <div class="border-r border-stone-200/50 h-full"></div>
+
+                <!-- Monday -->
+                <div class="relative border-r border-stone-200/50 h-full p-2">
+                  <div class="absolute top-[80px] left-2 right-2 h-40 bg-primary-container/15 border-l-2 border-primary-container p-3 cursor-pointer group hover:bg-primary-container/25 transition-colors">
+                    <div class="flex justify-between items-start mb-1">
+                      <span class="font-label-md uppercase text-[10px] tracking-widest text-primary">Artes Visuales</span>
+                      <span class="material-symbols-outlined text-xs text-primary" data-icon="brush">brush</span>
+                    </div>
+                    <p class="font-body-md font-bold text-xs text-stone-800">Introduction to Oil Painting</p>
+                    <p class="font-body-md text-[10px] text-stone-500 mt-1">Studio 402 • 12 Students</p>
+                  </div>
+                </div>
+
+                <!-- Tuesday -->
+                <div class="relative border-r border-stone-200/50 h-full p-2">
+                  <div class="absolute top-[160px] left-2 right-2 h-[120px] bg-tertiary/10 border-l-2 border-tertiary p-3 cursor-pointer group hover:bg-tertiary/20 transition-colors">
+                    <div class="flex justify-between items-start mb-1">
+                      <span class="font-label-md uppercase text-[10px] tracking-widest text-tertiary">Historia</span>
+                      <span class="material-symbols-outlined text-xs text-tertiary" data-icon="menu_book">menu_book</span>
+                    </div>
+                    <p class="font-body-md font-bold text-xs text-stone-800">Modernismo Colombiano</p>
+                    <p class="font-body-md text-[10px] text-stone-500 mt-1">Gallery A • 20 Students</p>
+                  </div>
+                  <div class="absolute top-[360px] left-2 right-2 h-20 bg-primary/10 border-l-2 border-primary p-3 cursor-pointer group hover:bg-primary/20 transition-colors">
+                    <p class="font-body-md font-bold text-xs text-stone-800 leading-tight">Faculty Review Session</p>
+                    <p class="font-body-md text-[10px] text-stone-500">Boardroom</p>
+                  </div>
+                </div>
+
+                <!-- Wednesday -->
+                <div class="relative border-r border-stone-200/50 h-full p-2">
+                  <div class="absolute top-[40px] left-2 right-2 h-40 bg-primary-container/15 border-l-2 border-primary-container p-3 cursor-pointer group hover:bg-primary-container/25 transition-colors">
+                    <div class="flex justify-between items-start mb-1">
+                      <span class="font-label-md uppercase text-[10px] tracking-widest text-primary">Artes Visuales</span>
+                      <span class="material-symbols-outlined text-xs text-primary" data-icon="palette">palette</span>
+                    </div>
+                    <p class="font-body-md font-bold text-xs text-stone-800">Sketching for Sculptors</p>
+                    <p class="font-body-md text-[10px] text-stone-500 mt-1">Annex II • 8 Students</p>
+                  </div>
+                  <div class="absolute top-[280px] left-2 right-2 h-[160px] bg-tertiary-container/15 border-l-2 border-tertiary-container p-3 cursor-pointer group hover:bg-tertiary-container/25 transition-colors">
+                    <div class="flex justify-between items-start mb-1">
+                      <span class="font-label-md uppercase text-[10px] tracking-widest text-tertiary-container">Curation</span>
+                      <span class="material-symbols-outlined text-xs text-tertiary-container" data-icon="collections">collections</span>
+                    </div>
+                    <p class="font-body-md font-bold text-xs text-stone-800">Portfolio Critique</p>
+                    <p class="font-body-md text-[10px] text-stone-500 mt-1">One-on-One • Mentorship</p>
+                  </div>
+                </div>
+
+                <!-- Thursday -->
+                <div class="relative border-r border-stone-200/50 h-full p-2">
+                  <div class="absolute top-[160px] left-2 right-2 h-40 bg-secondary-container/10 border-l-2 border-secondary-container p-3 cursor-pointer group hover:bg-secondary-container/20 transition-colors">
+                    <div class="flex justify-between items-start mb-1">
+                      <span class="font-label-md uppercase text-[10px] tracking-widest text-secondary">Workshop</span>
+                      <span class="material-symbols-outlined text-xs text-secondary" data-icon="architecture">architecture</span>
+                    </div>
+                    <p class="font-body-md font-bold text-xs text-stone-800">Advanced Techniques</p>
+                    <p class="font-body-md text-[10px] text-stone-500 mt-1">Main Studio • 15 Students</p>
+                  </div>
+                </div>
+
+                <!-- Friday -->
+                <div class="relative h-full p-2">
+                  <div class="absolute top-[480px] left-2 right-2 h-20 bg-surface-container-high border-l-2 border-stone-300 p-3 opacity-60">
+                    <p class="font-label-md uppercase text-[10px] tracking-widest text-stone-400 mb-1">Blocked</p>
+                    <p class="font-body-md font-bold text-xs text-stone-500">Exhibit Preparation</p>
+                  </div>
+                  <div class="absolute top-[240px] left-2 right-2 h-40 bg-tertiary/10 border-l-2 border-tertiary p-3 cursor-pointer group hover:bg-tertiary/20 transition-colors">
+                    <div class="flex justify-between items-start mb-1">
+                      <span class="font-label-md uppercase text-[10px] tracking-widest text-tertiary">Seminar</span>
+                      <span class="material-symbols-outlined text-xs text-tertiary" data-icon="forum">forum</span>
+                    </div>
+                    <p class="font-body-md font-bold text-xs text-stone-800">Public Art &amp; Society</p>
+                    <p class="font-body-md text-[10px] text-stone-500 mt-1">Auditorium • Open Session</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Session List (Mobile View Alternative / Details) -->
+          <div class="mt-xl grid grid-cols-1 lg:grid-cols-3 gap-lg">
+            <div class="lg:col-span-2">
+              <h3 class="font-headline-md text-stone-900 mb-md">Upcoming Today</h3>
+              <div class="space-y-4">
+                <div class="bg-surface-container-lowest p-md flex items-center gap-6 group hover:shadow-lg transition-all duration-300 border border-stone-200/30">
+                  <div class="text-center w-16">
+                    <p class="font-label-md text-primary text-xs">MON</p>
+                    <p class="font-headline-md">21</p>
+                  </div>
+                  <div class="flex-1">
+                    <p class="font-label-md uppercase tracking-[0.1em] text-[10px] text-[#4D7198]">09:00 - 11:00 AM</p>
+                    <h4 class="font-body-md font-bold text-stone-800">Introduction to Oil Painting</h4>
+                    <p class="font-body-md text-sm text-stone-500">Visual Arts Center • Room 12</p>
+                  </div>
+                  <button class="w-10 h-10 rounded-full border border-stone-200 flex items-center justify-center text-stone-400 group-hover:border-primary group-hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+                  </button>
+                </div>
+
+                <div class="bg-surface-container-lowest p-md flex items-center gap-6 group hover:shadow-lg transition-all duration-300 border border-stone-200/30">
+                  <div class="text-center w-16">
+                    <p class="font-label-md text-primary text-xs">MON</p>
+                    <p class="font-headline-md">21</p>
+                  </div>
+                  <div class="flex-1">
+                    <p class="font-label-md uppercase tracking-[0.1em] text-[10px] text-[#4D7198]">02:00 - 04:00 PM</p>
+                    <h4 class="font-body-md font-bold text-stone-800">Canvas Priming Workshop</h4>
+                    <p class="font-body-md text-sm text-stone-500">Basement Lab • Tech Support</p>
+                  </div>
+                  <button class="w-10 h-10 rounded-full border border-stone-200 flex items-center justify-center text-stone-400 group-hover:border-primary group-hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <aside class="space-y-lg">
+              <div class="bg-surface-container-lowest p-lg border border-stone-200/30">
+                <h3 class="font-label-md uppercase tracking-widest text-stone-400 text-xs mb-4">Quick Insights</h3>
+                <div class="space-y-6">
+                  <div>
+                    <div class="flex justify-between items-end mb-1">
+                      <p class="font-body-md text-sm font-bold">Teaching Load</p>
+                      <p class="font-label-md text-xs text-primary">18 / 24 hrs</p>
+                    </div>
+                    <div class="w-full h-1 bg-stone-200"><div class="h-full bg-primary" style="width: 75%"></div></div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between items-end mb-1">
+                      <p class="font-body-md text-sm font-bold">Grading Progress</p>
+                      <p class="font-label-md text-xs text-primary">62%</p>
+                    </div>
+                    <div class="w-full h-1 bg-stone-200"><div class="h-full bg-tertiary" style="width: 62%"></div></div>
+                  </div>
+                </div>
+                <button class="w-full mt-8 border border-stone-800 text-stone-800 py-3 font-label-md uppercase tracking-widest text-[10px] hover:bg-stone-800 hover:text-white transition-all">
+                  Download Weekly Report
+                </button>
+              </div>
+
+              <div class="relative overflow-hidden group">
+                <img
+                  alt="Art studio"
+                  class="w-full h-48 object-cover opacity-80 group-hover:scale-105 transition-transform duration-700"
+                  data-alt="Sun-drenched classic art studio with wooden easels, white walls, and large windows overlooking a historic courtyard"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4cAOznsKnyKVaejqy39LqloUIVRoeMMpTD9IBSYDOy8Wa3Ov4MZi_HRqcepy-VJDBp9gAitHOIM5AzTZL9ivv_lJT5utaCWUTxn1gGVbEk3KkgLI4pZb7b5cLF8Sv-FH5sWFSgJTUpzCXXh5NbZl1YhC1dyul1ETGGXXxVEHSNRJvGBrnR3v3fnJmwnf4OTyuEILEeJDGSbj4FpzsKl75YvTfRsbzfJE_0hMB7VtxxTEDudcfSOO74XhXJbyzTxwOFyI7G9uA55M"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-stone-900/60 to-transparent flex flex-col justify-end p-6">
+                  <p class="font-label-md uppercase tracking-widest text-white text-[10px]">Upcoming Exhibition</p>
+                  <h4 class="font-headline-md text-white">The Tejada Legacy</h4>
+                  <p class="text-white/80 font-body-md text-xs mt-1">Begins Nov 12, Main Gallery</p>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

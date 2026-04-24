@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lucy Tejada Portal - Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#fc5f42",
+                        "outline-variant": "#ddc0ba",
+                        "primary-container": "#e2725b",
+                        "inverse-surface": "#303030",
+                        "secondary": "#b32a13",
+                        "surface-container": "#f0eded",
+                        "on-background": "#1b1c1c",
+                        "on-secondary-fixed": "#3f0400",
+                        "outline": "#89726d",
+                        "primary": "#9f402d",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#eae8e7",
+                        "primary-fixed": "#ffdad3",
+                        "on-secondary-fixed-variant": "#8e1200",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#7296bf",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#d0e4ff",
+                        "surface-bright": "#fbf9f8",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#5d0800",
+                        "surface-tint": "#9f402d",
+                        "on-primary-fixed": "#3e0500",
+                        "primary-fixed-dim": "#ffb4a5",
+                        "on-tertiary-fixed-variant": "#22496e",
+                        "inverse-on-surface": "#f3f0f0",
+                        "background": "#f5f2eb",
+                        "on-primary-container": "#5a0d02",
+                        "surface-dim": "#dcd9d9",
+                        "tertiary": "#3c6187",
+                        "on-surface": "#1b1c1c",
+                        "on-tertiary-fixed": "#001d35",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#ffb4a5",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f6f3f2",
+                        "secondary-fixed": "#ffdad3",
+                        "on-surface-variant": "#56423e",
+                        "secondary-fixed-dim": "#ffb4a5",
+                        "on-tertiary-container": "#002e4f",
+                        "surface": "#fbf9f8",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e4e2e1",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e4e2e1",
+                        "tertiary-fixed-dim": "#a5caf5",
+                        "on-primary-fixed-variant": "#802918",
+                        "heritage-beige": "#f5f2eb",
+                        "heritage-cream": "#faf7f2",
+                        "heritage-sidebar": "#ebe7dc",
+                        "terracotta": "#e2725b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "container-max": "1280px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "xxl": "80px",
+                        "xl": "48px",
+                        "gutter": "24px",
+                        "sm": "8px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-xl": ["Noto Serif"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Manrope"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Noto Serif"],
+                        "headline-lg": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+        }
+        .grain-texture {
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCOG8Dt6J0AP8Rj9y_5_Ifcxb687fM-sg0YMicYJ-f9CUf7BmGZNknsAydddwEE44deHK_WctDBs-4dnu6OJxM6VCDPPPjnl8Fp9m9ILQYlDNFgSmcR5WqoWwQVThELqt6bhGc-qcpqg97DiVcGyUIzicryTRpMiI4uKA1mCdnPl517DJYEzsG6B5uVKlN2ockLbNzqA5RDmS3X9RMpUh0JA18vl9opbXHCA5VU6g_7jjT9vc4HsamWA0R1hmwTF9QrUU-u-F6JHmM);
+            opacity: 0.03
+        }
+    </style>
+</head>
+<body class="bg-heritage-beige font-body-md text-on-surface antialiased">
+<div class="flex h-screen overflow-hidden">
+<!-- SideNavBar Navigation Component -->
+<aside class="hidden md:flex flex-col h-full py-10 w-64 bg-heritage-sidebar dark:bg-stone-950 border-r border-stone-200/50 dark:border-stone-800 shadow-[10px_0_30px_-15px_rgba(0,0,0,0.05)] z-20">
+<div class="px-8 mb-10">
+<h1 class="font-['Noto_Serif'] italic text-lg text-stone-900 dark:text-stone-100 mb-1">Cultural Center</h1>
+<p class="font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold text-terracotta">Educator Portal</p>
+</div>
+<nav class="flex-1 space-y-1 overflow-y-auto">
+<a class="text-terracotta border-l-2 border-terracotta bg-heritage-cream/50 dark:bg-stone-900/50 pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold ease-in-out transition-all duration-300" href="index.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+                    Dashboard
+                </a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] hover:bg-heritage-cream dark:hover:bg-stone-900 pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold ease-in-out transition-all duration-300" href="estudiantes.html">
+<span class="material-symbols-outlined">group</span>
+                    Students
+                </a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] hover:bg-heritage-cream dark:hover:bg-stone-900 pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold ease-in-out transition-all duration-300" href="#">
+<span class="material-symbols-outlined">person</span>
+                    Teachers
+                </a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] hover:bg-heritage-cream dark:hover:bg-stone-900 pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold ease-in-out transition-all duration-300" href="programas.html">
+<span class="material-symbols-outlined">menu_book</span>
+                    My Classes
+                </a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] hover:bg-heritage-cream dark:hover:bg-stone-900 pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold ease-in-out transition-all duration-300" href="#">
+<span class="material-symbols-outlined">how_to_reg</span>
+                    Attendance
+                </a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] hover:bg-heritage-cream dark:hover:bg-stone-900 pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold ease-in-out transition-all duration-300" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+                    Schedule
+                </a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] hover:bg-heritage-cream dark:hover:bg-stone-900 pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold ease-in-out transition-all duration-300" href="reportes.html">
+<span class="material-symbols-outlined">analytics</span>
+                    Evaluations
+                </a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] hover:bg-heritage-cream dark:hover:bg-stone-900 pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold ease-in-out transition-all duration-300" href="#">
+<span class="material-symbols-outlined">article</span>
+                    Content
+                </a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] hover:bg-heritage-cream dark:hover:bg-stone-900 pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold ease-in-out transition-all duration-300" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+                    Messages
+                </a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-[#4D7198] hover:bg-heritage-cream dark:hover:bg-stone-900 pl-4 py-3 flex items-center gap-3 font-['Manrope'] uppercase tracking-[0.15em] text-[11px] font-bold ease-in-out transition-all duration-300" href="#">
+<span class="material-symbols-outlined">event</span>
+                    Events
+                </a>
+</nav>
+<div class="px-8 mt-auto border-t border-stone-200/50 pt-6">
+<div class="flex items-center gap-3">
+<img alt="Admin user" class="w-10 h-10 rounded-full object-cover" data-alt="close-up portrait of professional female administrator in elegant business attire against warm studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7dQU7Qyc_HjvG7HdpnIXDjYBSsOsp1LF6XYYkKapekLwHX9iBApBygAX55Xy8U00mUqwAw06cFWCgIqXGTO9g2JlzEtjizKotHG_A1o3EGmrnat_SQqY30exrVVZLK2tUwE9p78YzktIl9Ddmy_cr8GcoFA12TC3AkBphhcOxqXpPDz7mYfBmQq5R1sgVH3bLwDksE4QFdTM_O1sFbI7z4GbdabVQsE1aaHmhFCF5Xx51XDRzyH8Rn8kP5WNMlrg0p5vcevanscQ"/>
+<div>
+<p class="text-[11px] font-bold text-stone-900 font-['Manrope'] uppercase tracking-wider">M. Tejada</p>
+<p class="text-[10px] text-stone-500 font-['Manrope']">ADMINISTRADOR</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col min-w-0 overflow-hidden relative">
+<div class="absolute inset-0 grain-texture pointer-events-none"></div>
+<!-- TopAppBar Navigation Component -->
+<header class="flex justify-between items-center w-full px-8 py-4 bg-heritage-beige dark:bg-stone-900 border-b border-stone-200/50 dark:border-stone-800 z-10">
+<div class="flex items-center gap-6">
+<span class="text-xl font-bold uppercase tracking-widest text-terracotta font-['Noto_Serif']">Lucy Tejada Portal</span>
+<div class="hidden lg:flex items-center bg-heritage-cream dark:bg-stone-800 rounded-full px-4 py-1.5 border border-outline/10">
+<span class="material-symbols-outlined text-stone-400 text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-48 font-['Manrope']" placeholder="Buscar expedientes..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-stone-500 dark:text-stone-400 hover:text-terracotta transition-colors duration-200 active:scale-98">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-stone-500 dark:text-stone-400 hover:text-terracotta transition-colors duration-200 active:scale-98">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="h-6 w-px bg-stone-300 dark:bg-stone-700 mx-2"></div>
+<span class="font-['Noto_Serif'] text-stone-800 dark:text-stone-100 text-sm font-medium">Panel Administrativo</span>
+</div>
+</header>
+<!-- Dashboard Content Scrollable -->
+<div class="flex-1 overflow-y-auto p-8 lg:p-12 space-y-xl">
+<!-- Welcome Section -->
+<div class="space-y-sm">
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Panel Administrativo</h2>
+<p class="font-headline-md text-headline-md italic text-stone-500">Centro Cultural Lucy Tejada</p>
+</div>
+<!-- KPI Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-lg">
+<!-- Total Students -->
+<div class="bg-heritage-cream p-lg border border-stone-200/20 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] rounded hover:scale-[1.01] transition-transform">
+<p class="font-label-md text-label-md text-terracotta mb-sm">TOTAL STUDENTS</p>
+<div class="flex items-end gap-2">
+<span class="font-headline-lg text-headline-lg">1,240</span>
+<span class="text-emerald-600 text-xs font-bold mb-1">+4.2%</span>
+</div>
+<div class="mt-4 h-1 bg-stone-200 rounded-full overflow-hidden">
+<div class="h-full bg-terracotta w-3/4"></div>
+</div>
+</div>
+<!-- Total Teachers -->
+<div class="bg-heritage-cream p-lg border border-stone-200/20 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] rounded hover:scale-[1.01] transition-transform">
+<p class="font-label-md text-label-md text-terracotta mb-sm">TOTAL TEACHERS</p>
+<div class="flex items-end gap-2">
+<span class="font-headline-lg text-headline-lg">45</span>
+</div>
+<p class="text-stone-400 text-[10px] font-['Manrope'] mt-4 uppercase">7 NEW THIS SEMESTER</p>
+</div>
+<!-- Active Programs -->
+<div class="bg-heritage-cream p-lg border border-stone-200/20 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] rounded hover:scale-[1.01] transition-transform">
+<p class="font-label-md text-label-md text-terracotta mb-sm">ACTIVE PROGRAMS</p>
+<div class="flex items-end gap-2">
+<span class="font-headline-lg text-headline-lg">4</span>
+</div>
+<p class="text-stone-400 text-[10px] font-['Manrope'] mt-4 uppercase">DANZA, MÚSICA, TEATRO, PINTURA</p>
+</div>
+<!-- Average Attendance -->
+<div class="bg-heritage-cream p-lg border border-stone-200/20 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] rounded hover:scale-[1.01] transition-transform">
+<p class="font-label-md text-label-md text-terracotta mb-sm">AVG ATTENDANCE</p>
+<div class="flex items-end gap-2">
+<span class="font-headline-lg text-headline-lg">94%</span>
+</div>
+<div class="mt-4 flex gap-1">
+<div class="h-1 flex-1 bg-terracotta"></div>
+<div class="h-1 flex-1 bg-terracotta"></div>
+<div class="h-1 flex-1 bg-terracotta"></div>
+<div class="h-1 flex-1 bg-terracotta"></div>
+<div class="h-1 flex-1 bg-stone-200"></div>
+</div>
+</div>
+</div>
+<!-- Main Grid: Trends & Activity -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-xl">
+<!-- Enrollment Trends Chart (Simulated) -->
+<div class="lg:col-span-2 space-y-md">
+<div class="flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md">Enrollment Trends</h3>
+<div class="flex gap-2">
+<span class="bg-stone-200 px-3 py-1 text-[10px] font-bold font-['Manrope'] rounded-full">SEMES-A</span>
+<span class="bg-terracotta/10 text-terracotta px-3 py-1 text-[10px] font-bold font-['Manrope'] rounded-full">SEMES-B</span>
+</div>
+</div>
+<div class="bg-heritage-cream border border-stone-200/50 p-8 h-80 flex items-end justify-between gap-4 relative rounded shadow-sm">
+<!-- Chart Grid Lines -->
+<div class="absolute inset-x-8 inset-y-12 flex flex-col justify-between pointer-events-none">
+<div class="border-b border-stone-200/30 w-full h-px"></div>
+<div class="border-b border-stone-200/30 w-full h-px"></div>
+<div class="border-b border-stone-200/30 w-full h-px"></div>
+<div class="border-b border-stone-200/30 w-full h-px"></div>
+</div>
+<!-- Bars -->
+<div class="flex-1 flex flex-col justify-end group">
+<div class="bg-stone-200/50 h-[40%] rounded-t-sm transition-all group-hover:bg-stone-300"></div>
+<div class="bg-terracotta/40 h-[60%] rounded-t-sm transition-all group-hover:bg-terracotta"></div>
+<p class="text-[10px] text-center mt-2 font-['Manrope']">FEB</p>
+</div>
+<div class="flex-1 flex flex-col justify-end group">
+<div class="bg-stone-200/50 h-[50%] rounded-t-sm transition-all group-hover:bg-stone-300"></div>
+<div class="bg-terracotta/40 h-[75%] rounded-t-sm transition-all group-hover:bg-terracotta"></div>
+<p class="text-[10px] text-center mt-2 font-['Manrope']">MAR</p>
+</div>
+<div class="flex-1 flex flex-col justify-end group">
+<div class="bg-stone-200/50 h-[45%] rounded-t-sm transition-all group-hover:bg-stone-300"></div>
+<div class="bg-terracotta/40 h-[85%] rounded-t-sm transition-all group-hover:bg-terracotta"></div>
+<p class="text-[10px] text-center mt-2 font-['Manrope']">APR</p>
+</div>
+<div class="flex-1 flex flex-col justify-end group">
+<div class="bg-stone-200/50 h-[60%] rounded-t-sm transition-all group-hover:bg-stone-300"></div>
+<div class="bg-terracotta/40 h-[95%] rounded-t-sm transition-all group-hover:bg-terracotta"></div>
+<p class="text-[10px] text-center mt-2 font-['Manrope']">MAY</p>
+</div>
+<div class="flex-1 flex flex-col justify-end group">
+<div class="bg-stone-200/50 h-[30%] rounded-t-sm transition-all group-hover:bg-stone-300"></div>
+<div class="bg-terracotta/40 h-[50%] rounded-t-sm transition-all group-hover:bg-terracotta"></div>
+<p class="text-[10px] text-center mt-2 font-['Manrope']">JUN</p>
+</div>
+</div>
+</div>
+<!-- Recent Activity List -->
+<div class="space-y-md">
+<h3 class="font-headline-md text-headline-md">Recent Activity</h3>
+<div class="bg-heritage-cream border border-stone-200/50 rounded p-6 divide-y divide-stone-200/30 shadow-sm">
+<div class="py-4 first:pt-0">
+<p class="text-xs text-stone-400 font-['Manrope'] uppercase tracking-tighter mb-1">Hoy, 10:24 AM</p>
+<p class="text-sm font-medium">Nuevo estudiante inscrito en Danza</p>
+<p class="text-[11px] text-[#4D7198]">Referencia: #ST-8821</p>
+</div>
+<div class="py-4">
+<p class="text-xs text-stone-400 font-['Manrope'] uppercase tracking-tighter mb-1">Hoy, 08:15 AM</p>
+<p class="text-sm font-medium">Profesor asignado a Música</p>
+<p class="text-[11px] text-[#4D7198]">Docente: Carlos Rivera</p>
+</div>
+<div class="py-4">
+<p class="text-xs text-stone-400 font-['Manrope'] uppercase tracking-tighter mb-1">Ayer, 16:40 PM</p>
+<p class="text-sm font-medium">Nuevo evento publicado</p>
+<p class="text-[11px] text-[#4D7198]">Gala de Cierre Verano</p>
+</div>
+<div class="py-4 last:pb-0">
+<p class="text-xs text-stone-400 font-['Manrope'] uppercase tracking-tighter mb-1">Ayer, 11:20 AM</p>
+<p class="text-sm font-medium">Actualización de Schedule</p>
+<p class="text-[11px] text-[#4D7198]">Módulo de Pintura II</p>
+</div>
+</div>
+</div>
+</div>
+<!-- System Alerts & Featured Quote -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl">
+<!-- System Alerts -->
+<div class="space-y-md">
+<h3 class="font-headline-md text-headline-md flex items-center gap-2">
+<span class="material-symbols-outlined text-error">warning</span>
+                            Alerts
+                        </h3>
+<div class="space-y-sm">
+<div class="bg-error/5 border-l-4 border-error p-4 flex justify-between items-center rounded-r shadow-sm">
+<div>
+<p class="text-sm font-bold text-error">CAPACITY ALERT</p>
+<p class="text-xs text-stone-600">Clase de Teatro al 95% de capacidad</p>
+</div>
+<span class="material-symbols-outlined text-error text-sm">open_in_new</span>
+</div>
+<div class="bg-terracotta/5 border-l-4 border-terracotta p-4 flex justify-between items-center rounded-r shadow-sm">
+<div>
+<p class="text-sm font-bold text-terracotta">PENDING REPORT</p>
+<p class="text-xs text-stone-600">Reporte mensual de asistencia pendiente</p>
+</div>
+<span class="material-symbols-outlined text-terracotta text-sm">assignment_late</span>
+</div>
+</div>
+</div>
+<!-- Featured Quote Component -->
+<div class="flex items-center">
+<div class="border-l-[3px] border-terracotta pl-8 py-4">
+<blockquote class="font-['Noto_Serif'] italic text-headline-md text-stone-700 leading-relaxed">
+                                "El arte no es un espejo para reflejar el mundo, sino un martillo para darle forma."
+                            </blockquote>
+<cite class="block mt-4 font-['Manrope'] text-xs font-extrabold uppercase tracking-[0.2em] text-terracotta">
+                                — Lucy Tejada
+                            </cite>
+</div>
+</div>
+</div>
+<!-- Footer Spacer -->
+<div class="h-20"></div>
+</div>
+</main>
+<!-- Floating Action Button for Dashboard -->
+<div class="fixed bottom-10 right-10">
+<button class="bg-terracotta text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</body></html>
